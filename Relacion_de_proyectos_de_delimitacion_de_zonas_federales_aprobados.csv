@@ -1,0 +1,701 @@
+No.,Año de elaboración ,OC/DL Titular del proyecto ,Río / Arroyo / Laguna / Presa del proyecto,Kilometraje,Publicado Datos Abiertos,Estatus Real (Aprobados),Estatus Auditoria (Aptobados),PlaNos digitales,PlaNos escaneados
+1,2009,Aguascalientes,Río San Pedro,0.5,Si,Si,Si,Si,Si
+2,2013,Aguascalientes,"Río Calvillo, Arroyo  Hondo, Arroyo  Huenchillo, Arroyo  Las Chaveñas, Arroyo  Los Huenchos y Arroyo  Salto Prieto",41.57,Si,Si,Si,Si,Si
+3,2014,Aguascalientes,Arroyo  las Viboras y Afluentes,32.24,Si,Si,Si,Si,Si
+4,2014,Aguascalientes,Arroyo  la Escondida y Afluentes,28.4,Si,Si,Si,Si,Si
+5,2014,Aguascalientes,Arroyo  San Francisco,12.61,Si,Si,Si,Si,Si
+6,2014,Aguascalientes,Río Morcinique 16.64 km y Afluente Arroyo  las trancas 8.3 km.,24.94,Si,Si,Si,Si,No
+7,2012,Baja California Sur,"Arroyo  salvial y sus Afluentes el Salado I, el Salado II y el Salado III",6.18,Si,Si,Si,No,Si
+8,2009,Baja California Sur,Arroyo  Zacatal,6.14,Si,Si,Si,Si,Si
+9,2010,Baja California Sur,Arroyo  Santa Maria,3.53,Si,Si,Si,Si,Si
+10,2010,Baja California Sur,Arroyo s sin nombre y sin nombre 2.,5.6,Si,Si,Si,Si,Si
+11,2014,Baja California Sur,Arroyo  Salto Seco,4,Si,Si,Si,Si,Si
+12,2014,Baja California Sur,Arroyo  El Salto,3.8,Si,Si,Si,Si,Si
+13,2014,Baja California Sur,Arroyo  San Lucas ,2,Si,Si,Si,Si,Si
+14,2014,Baja California Sur,Arroyo  Salto Seco,5.7,Si,Si,Si,Si,Si
+15,2014,Baja California Sur,Arroyo  Afluente Salto Seco I,2.3,Si,Si,Si,Si,Si
+16,2014,Baja California Sur,Arroyo  Afluente Salto Seco II,3,Si,Si,Si,Si,Si
+17,2014,Baja California Sur,Arroyo  San Lucas ,1.8,Si,Si,Si,Si,Si
+18,2014,Baja California Sur,Arroyo  El Salto,7.5,Si,Si,Si,Si,Si
+19,2010,Campeche,Río Candelaroa,20,Si,Si,Si,Si,Si
+20,2011,Campeche,Río Palizada,20,Si,Si,Si,Si,Si
+21,2013,Campeche,Río Champotón,21.34,Si,Si,Si,Si,Si
+22,2013,Campeche,Río Palizada,20.45,Si,Si,Si,Si,Si
+23,2014,Campeche,Río Champotón,20.13,Si,Si,Si,Si,Si
+24,2014,Campeche,Río Mamantel,25.54,Si,Si,Si,Si,Si
+25,2014,Campeche,Río Candelaria,29.86,Si,Si,Si,Si,Si
+26,2009,Chihuahua,Río Chuviscar,6.55,Si,Si,Si,Si,Si
+27,2009,Chihuahua,Río Sacramento,30.3,Si,Si,Si,Si,Si
+28,2009,Chihuahua,Río Parrarl y sus Afluentes,16.3,Si,Si,Si,Si,Si
+29,2009,Chihuahua,Arroyo  El Indio,5.88,Si,Si,Si,Si,Si
+30,2009,Chihuahua,Arroyo  Cementera,3.15,Si,Si,Si,Si,Si
+31,2009,Chihuahua,Arroyo  Parque Uno,2.2,Si,Si,Si,Si,Si
+32,2009,Chihuahua,Arroyo  Parque Dos,0.67,Si,Si,Si,Si,Si
+33,2009,Chihuahua,Arroyo  Suroeste,1.97,Si,Si,Si,Si,Si
+34,2010,Chihuahua,Río Casas Grandes,25.76,Si,Si,Si,Si,Si
+35,2011,Chihuahua,Río Chuviscar,27.7,Si,Si,Si,Si,Si
+36,2011,Chihuahua,Río San Pedro,20,Si,Si,Si,Si,Si
+37,2013,Chihuahua,Río Florido,28.05,Si,Si,Si,Si,Si
+38,2013,Chihuahua,Río Conchos,62.4,Si,Si,Si,Si,Si
+39,2014,Chihuahua,Arroyo  Saucito,7.45,Si,Si,Si,Si,Si
+40,2014,Chihuahua,Río Los Arcos,6.97,Si,Si,Si,Si,Si
+41,2014,Chihuahua,Río los Nogales,9.75,Si,Si,Si,Si,Si
+42,2014,Chihuahua,Río el Picacho,8.29,Si,Si,Si,Si,Si
+43,2014,Chihuahua,Río Magallanes,3.94,Si,Si,Si,Si,Si
+44,2014,Chihuahua,Río Galerias 1,7.48,Si,Si,Si,Si,Si
+45,2014,Chihuahua,Río Galerias 2,3.61,Si,Si,Si,Si,Si
+46,2014,Chihuahua,Río Cantera,10.92,Si,Si,Si,Si,Si
+47,2014,Chihuahua,Río Santa Mária,54.99,Si,Si,Si,Si,Si
+48,2012,Coahuila,Arroyo  El Cuatro,2.34,Si,Si,Si,Si,Si
+49,2013,Coahuila,Río Sabinas,45.06,Si,Si,Si,Si,Si
+50,2014,Coahuila,Río Bravo,40.71,Si,Si,Si,No,Si
+51,2014,Coahuila,Río Los Patos,16.06,Si,Si,Si,Si,Si
+52,2014,Coahuila,Río Villa Universidad,3.42,Si,Si,Si,Si,Si
+53,2014,Coahuila,Río Tetillas,1.21,Si,Si,Si,Si,Si
+54,2014,Coahuila,Río Los Narro,6.17,Si,Si,Si,Si,Si
+55,2014,Coahuila,Arroyo  Morillo,4.19,Si,Si,Si,Si,Si
+56,2014,Coahuila,Río El Martillo,4.43,Si,Si,Si,Si,Si
+57,2014,Coahuila,Arroyo  El Dorado,3.12,Si,Si,Si,Si,Si
+58,2014,Coahuila,Río La Encantada,15.83,Si,Si,Si,Si,Si
+59,2014,Coahuila,Arroyo  El Mimbre,10.48,Si,Si,Si,Si,Si
+60,2014,Coahuila,Arrollo Ceballos primera etapa,4.1,Si,Si,Si,Si,Si
+61,2010,Colima,Río Colima,3.78,Si,Si,Si,Si,No
+62,2014,Colima,Arroyo  los Trastes,2.24,Si,Si,Si,Si,No
+63,2014,Colima,Arroyo  el Diablo,1.89,Si,Si,Si,Si,No
+64,2014,Colima,Arroyo  Suchitlan,2.86,Si,Si,Si,Si,No
+65,2014,Colima,Arroyo  Laguna de Alcuzahue,2.7,Si,Si,Si,Si,Si
+66,2014,Colima,Río Comala,7.5,Si,Si,Si,Si,No
+67,2014,Colima,Río San Palmar,10.49,Si,Si,Si,Si,No
+68,2014,Colima,Río Minatitlán,3.1,Si,Si,Si,Si,No
+69,2008,Durango,Arroyo  Seco,15.24,Si,Si,Si,Si,Si
+70,2012,Durango,Río Peñon Blanco,2.67,Si,Si,Si,Si,Si
+71,2015,Durango,Manantiales Stener y los Lavaderos,0.25,Si,Si,Si,Si,No
+72,2014,Durango,Arroyo  Mimbres,2.48,Si,Si,Si,Si,Si
+73,2014,Durango,Arroyo  El Salto,2.44,Si,Si,Si,Si,Si
+74,2010,Guanajuato,Arroyo  Mariches,3.7,Si,Si,Si,Si,Si
+75,2013,Guanajuato,Río La Plata,6.08,Si,Si,Si,Si,Si
+76,2013,Guanajuato,Río las Charcas,6.93,Si,Si,Si,Si,Si
+77,2013,Guanajuato,Río Penjamo,5.22,Si,Si,Si,Si,Si
+78,2013,Guanajuato,Río San Juan de Otates,7.97,Si,Si,Si,Si,Si
+79,2013,Guanajuato,Río Juache,6.8,Si,Si,Si,Si,Si
+80,2013,Guanajuato,Río Batan,17.84,Si,Si,Si,Si,Si
+81,2013,Guanajuato,Arroyo  Jalpa de Cánovas,16.4,Si,Si,Si,Si,Si
+82,2013,Guanajuato,Arroyo  Cachinches,8.95,Si,Si,Si,Si,Si
+83,2014,Guanajuato,Río Lerma,1.31,Si,Si,Si,No,Si
+84,2014,Guanajuato,Río Laja,160.98,Si,Si,Si,Si,Si
+85,2014,Guanajuato,Río Guanajuato,71.21,Si,Si,Si,Si,Si
+86,2012,Guerrero,Río Ixtapa,4.14,Si,Si,Si,Si,Si
+87,2012,Guerrero,Río Cutzamala,0.57,Si,Si,Si,No,Si
+88,2013,Guerrero,Laguna de Tixtla,7,Si,Si,Si,Si,Si
+89,2014,Guerrero,Río Papagayo 1er etapa,8.5,Si,Si,Si,No,No
+90,2014,Guerrero,Río Papagayo 2da etapa,4.5,Si,Si,Si,Si,No
+91,2014,Guerrero,Arroyo  El Muerto y Afluentes,5.76,Si,Si,Si,Si,Si
+92,2014,Guerrero,Arroyo  Navidad,0.92,Si,Si,Si,Si,Si
+93,2014,Guerrero,Arroyo  Veladero,1.42,Si,Si,Si,Si,Si
+94,2014,Guerrero,Arroyo  el Perro,4.2,Si,Si,Si,Si,Si
+95,2014,Guerrero,Arroyo  Seco,6.41,Si,Si,Si,Si,Si
+96,2014,Guerrero,Arroyo s comprendidos entre la zona de Mozimba a Pie de la Cuesta,31.62,Si,Si,Si,Si,No
+97,2014,Guerrero,Río Petatlan 1ra etapa,3.2,Si,Si,Si,Si,No
+98,2014,Guerrero,Cuenca de la Bahía de Zihuatanejo,28.9,Si,Si,Si,Si,No
+99,2014,Guerrero,Río Ixtapa,6,Si,Si,Si,Si,Si
+100,2014,Guerrero,Río Pantla,7.66,Si,Si,Si,Si,Si
+101,2014,Guerrero,Río Azul 1ra etapa,5.12,Si,Si,Si,Si,Si
+102,2014,Guerrero,Río Azul 2da etapa,2.6,Si,Si,Si,Si,Si
+103,2014,Guerrero,Río Omitlán 1ra etapa,1.28,Si,Si,Si,Si,Si
+104,2014,Guerrero,Río Quetzala o Santa Catarina,3.66,Si,Si,Si,Si,Si
+105,2014,Guerrero,Laguna de Chautengo 1ra etapa,29.6,Si,Si,Si,Si,Si
+106,2014,Guerrero,Laguna Tecomate 1ra etapa,19.35,Si,Si,Si,Si,Si
+107,2014,Guerrero,Río Conchero,10,Si,Si,Si,Si,Si
+108,2014,Guerrero,Río Coyuca,10.04,Si,Si,Si,Si,Si
+109,2014,Guerrero,Río Tlapaneco 2da etapa,5,Si,Si,Si,Si,No
+110,2014,Guerrero,Río San Juan 1ra etapa,7.02,Si,Si,Si,Si,Si
+111,2014,Guerrero,Río Atoyac 1ra etapa,23.6,Si,Si,Si,Si,No
+112,2014,Guerrero,Cuenca del Anfiteatro 2da etapa,70.14,Si,Si,Si,Si,No
+113,2008,Hidalgo,Presa Estanzuela,0,Si,Si,Si,Si,Si
+114,2008,Hidalgo,Barranca la Sierrita,0.66,Si,Si,Si,Si,Si
+115,2009,Hidalgo,Barranca Metilatla,2.18,Si,Si,Si,Si,Si
+116,2009,Hidalgo,Barranca el Paraíso II,1.04,Si,Si,Si,Si,Si
+117,2010,Hidalgo,Río Tehuetlán,0.54,Si,Si,Si,Si,No
+118,2011,Hidalgo,Río Las Avenidas,11.45,Si,Si,Si,Si,Si
+119,2011,Hidalgo,Río El Salto,0.34,Si,Si,Si,Si,No
+120,2013,Hidalgo,Laguna de Apan,3.51,Si,Si,Si,Si,No
+121,2013,Hidalgo,Laguna de Tochac,27.79,Si,Si,Si,Si,Si
+122,2014,Hidalgo,"Río Pantepec y Arroyo s tributaRío s, Río Pantepec, Arroyo  Templado, Arroyo  Sin Nombre 1 y Arroyo  Sin Nombre 2",5.1,Si,Si,Si,Si,Si
+123,2014,Hidalgo,"AArroyo  Ojo de Agua, Río Panotlan, Río Santiago, San Lorenzo y San José",11.6,Si,Si,Si,Si,Si
+124,2014,Hidalgo,"Río Tecoluco, Río Caimantla, Río Tehuetlán, Río Tantima, Río Tultitlán y Río Coacuilco",13.4,Si,Si,Si,No,Si
+125,2014,Hidalgo,"Río Amajac 1, 2 y 3",7.2,Si,Si,Si,Si,Si
+126,2014,Hidalgo,Arroyo  El Salto o Seco o La Mora,3.02,Si,Si,Si,Si,Si
+127,2014,Hidalgo,Barranca Los Álamos o El Carrizal,2.04,Si,Si,Si,Si,Si
+128,2014,Hidalgo,Río Chicavasco,5,Si,Si,Si,Si,Si
+129,2014,Hidalgo,"Río Tula, Arroyo  San Marcos, Arroyo  El Coscomate, Arroyo  El Sauz, Río Tepeji, Arroyo  El Oro, Arroyo  Puerta de Cantera",11.9,Si,Si,Si,Si,Si
+130,2014,Hidalgo,"Arroyo  Papalote, Cembo, (San Bartolo o Spínola) y Azoyatla",10.3,Si,Si,Si,Si,Si
+131,2014,Hidalgo,Presa Requena,25.6,Si,Si,Si,Si,Si
+132,2014,Hidalgo,Río el Durazno,6.4,Si,Si,Si,Si,Si
+133,2014,Hidalgo,Río El Manantial,8.4,Si,Si,Si,Si,Si
+134,2014,Hidalgo,Presa Endho,49.6,Si,Si,Si,Si,Si
+135,2013,México,Río Ocoyoacac,18.09,Si,Si,Si,Si,No
+136,2013,México,Río Verdiguel y Ramales,12.03,Si,Si,Si,Si,No
+137,2013,México,Río Lerma,97.78,Si,Si,Si,Si,No
+138,2013,México,Río Sanabria,24.96,Si,Si,Si,Si,No
+139,2013,México,Río Mezapa,18.99,Si,Si,Si,Si,No
+140,2013,México,Río Ameyalco,18.47,Si,Si,Si,Si,No
+141,2013,México,Río Acalotl,27.63,Si,Si,Si,Si,No
+142,2013,México,Río Solanos,24.42,Si,Si,Si,Si,No
+143,2013,México,Río Santa Catarina,19.14,Si,Si,Si,Si,No
+144,2014,México,Río Tejalpa,54,Si,Si,Si,Si,No
+145,2014,México,Río Santiaguito,27.45,Si,Si,Si,Si,No
+146,2014,México,Río Arenal,34.65,Si,Si,Si,Si,No
+147,2014,México,Presa Huapango,19.85,Si,Si,Si,Si,No
+148,2014,México,Presa Santa Elena,10.99,Si,Si,Si,Si,No
+149,2011,Michoacán,Lago Zirahuen,15.03,Si,Si,Si,Si,No
+150,2011,Michoacán,Laguna Zacapu,5.56,Si,Si,Si,Si,No
+151,2014,Michoacán,Presa Cointzio,17.68,Si,Si,Si,Si,No
+152,2014,Michoacán,Dren Itzícuaro,4.36,Si,Si,Si,Si,No
+153,2014,Michoacán,Arroyo  Vallado,7.24,Si,Si,Si,Si,No
+154,2014,Michoacán,Lago de Pátzcuaro,103.3,Si,Si,Si,Si,No
+155,2014,Michoacán,Río Angulo,25.42,Si,Si,Si,Si,No
+156,2014,Michoacán,"Río Duero,",14.9,Si,Si,Si,Si,No
+157,2014,Michoacán,Río Cupatitzio ,10.13,Si,Si,Si,Si,No
+158,2014,Michoacán,Río Santa Bárbara,13.73,Si,Si,Si,Si,No
+159,2012,Nayarit,Río Ameca,2.48,Si,Si,Si,No,Si
+160,2013,Nayarit,Río Mololoa,20,Si,Si,Si,Si ,No
+161,2014,Nayarit,Río San Pedro,35.34,Si,Si,Si,Si ,No
+162,2014,Nayarit,Río Acaponeta,33,Si,Si,Si,Si ,No
+163,2011,OCAVM,Barranca Dolores Afluente s/n de la Barranca a la altura del predio ubicado en av. lomas altas 0+280 al 0+400,0.12,Si,Si,Si,No,No
+164,2011,OCAVM,Afluente del Río Sordo a la altura de la av. vista real 0+020 al 0+513.34,0.51,Si,Si,Si,No,No
+165,2011,OCAVM,Presa Texcaltlanco,0.5,Si,Si,Si,No,No
+166,2012,OCAVM,"Barranca de Enmedio, a la altura del predio ubicado en fuente de tritones en lomas de Tecamachalco, Edo Mex (2)",0.04,Si,Si,Si,No,Si
+167,2012,OCAVM,Afluente de la Barranca Tecamachalco en la colindancia con la calle de alcázar de Toledo en el distrito federal,0.54,Si,Si,Si,No,Si
+168,2012,OCAVM,"Río Tecamachalco, a la altura del predio ubicado en paseo de los ahuehuetes no. 500 (1.5)",0.8,Si,Si,Si,No,Si
+169,2011,OCAVM,"Canal el Molino a la altura del predio denominado el solar km 0+000.00 al km 0+117.00, localidad barRío  de San Bartolo, municipio de Tultitlán, México, d.f.",0.11,Si,Si,Si,Si,No
+170,2011,OCAVM,"Río el Salado del km 0+000.00al km 0+100.00, localidad Tlapanaloya, municipio de Tlapanaloya, estado de México.",0.1,Si,Si,Si,Si,No
+171,2011,OCAVM,"Río Moritas cadenamiento 3+920.00 al 4+040.00, localidad ampliación 1° de septiembre, municipio de Atizapán de Zaragoza, estado de México.",0.7,Si,Si,Si,Si,No
+172,2011,OCAVM,"Río Tecamachalco y Afluentes a la altura de la calle Tlapexco, cadenamiento 8+780.00 al 9+020..00, localidad loma de vista hermosa, delegación Cuajimalpa, México, d.f.",0.2,Si,Si,Si,Si,No
+173,2011,OCAVM,Afluente 2 del Río concepción del km 0+000.00 al 0+768.30 ,0.77,Si,Si,Si,Si,No
+174,2011,OCAVM,Río Santiago a la altura del predio ubicado en calle Melchor Ocampo s/n del km 0+000.00 al km 0+119.20,0.1,Si,Si,Si,Si,No
+175,2011,OCAVM,"Afluente de la Presa Guadalupe a la altura de la calle Eligio Ancona cadenamiento 0+000.00 al 0+400.00, localidad Santiago tepalcapa iii, municipio de Atizapán de Zaragoza, estado de México.",0.4,Si,Si,Si,Si,No
+176,2011,OCAVM,"Afluentes sin nombre de un Afluente de la presa Guadalupe desde su inicio hasta la calle Doroteo Arango cadenamiento 0+000.00 al 0+367.91, localidad ampliación Emiliano zapata, municipio de Atizapán de Zaragoza, estado de México.",0.36,Si,Si,Si,Si,No
+177,2011,OCAVM,"Afluente del Río Chico de los remedios cadenamiento 0+000.00 al 0+060.00, localidad las huertas, municipio de Naucalpan, estado de México.",0.06,Si,Si,Si,Si,No
+178,2011,OCAVM,"Río San Miguel del km 2+600.00 al km 2+780.00, localidad colonia universidad, municipio de Atizapán de Zaragoza, estado de México. VM DT 1726",0.12,Si,Si,Si,Si,Si
+179,2011,OCAVM,"Río San mateo a la altura de la avenida San mateo Nopala del km 0+000.00al km 0+100.00, localidad barRío  de Ixtapalcalco, municipio de Naucalpan, estado de México. Vm-DT-1706",0.1,Si,Si,Si,Si,Si
+180,2011,OCAVM,"Afluente Santa lucia del Río Mixcoac del km 0+060.00 al km 0+120.00, localidad pueblo de Santa lucia, delegación Álvaro obregón, d.f.",0.6,Si,Si,Si,Si,No
+181,2011,OCAVM,"Canal Santa Cruz a la altura del barRío  San Francisco Caltongo del km 0+000.00 al km 0+067.95, localidad Santa maría Nativitas, delegación Xochimilco, d.f.",0.06,Si,Si,Si,Si,No
+182,2011,OCAVM,"Afluente del Río  Verde los cuartos cadenamiento 0+000.00 al 0+090.00, localidad mancha iii, municipio de Naucalpan, estado de México. ",0.09,Si,Si,Si,Si,No
+183,2011,OCAVM,"Canal Santa Cruz a la altura de Hermenegildo galeana y madre selva cadenamiento0+000 al 0+048.94, localidad Xaltoncan, delegación Xochimilco, d.f.",0.05,Si,Si,Si,Si,No
+184,2011,OCAVM,"Río San Francisco a la altura del predio denominado milpa rancho cadenamiento 0+000.00 al 0+100.00, localidad San Francisco Ayotuxco, municipio de Huixquilucan, estado de México.",0.1,Si,Si,Si,Si,No
+185,2011,OCAVM," Río San Miguel en el municipio de Atizapán de Zaragoza, estado de México del km 3+540.00 al km 4+080.00, localidad de Santiago tepalcapa iii, municipio de Atizapán de Zaragoza, estado de México.",0.5,Si,Si,Si,Si,No
+186,2011,OCAVM,"Barranca la Armella a la altura de la avenida Inclán del km 0+000.00 al km 0+100.00, localidad lomas de Cuautepec, delegación Gustavo a. madero, d.f.",0.1,Si,Si,Si,Si,No
+187,2011,OCAVM,"Afluente Sin Nombre del Río Tepetlaoxtoc, cadenamiento 0+000.00 al 0+340.00, localidad centro, municipio de Tepetlaoxtoc, estado de México. ",0.34,Si,Si,Si,Si,No
+188,2011,OCAVM,"Río Castorena, a la altura de José maría Castorena cadenamiento 0+000.00 al 0+200.00, localidad Cuajimalpa, delegación Cuajimalpa, d.f.",0.2,Si,Si,Si,Si,No
+189,2011,OCAVM,Arroyo  La Loma a la altura de camino al olivo cadenamiento 0+000 al 0+400.00  ,0.4,Si,Si,Si,Si,No
+190,2011,OCAVM,"Canal Caltongo del Lago de Xochimilco a la altura de Nuevo León no. 3984 del km 0+000 al km 0+100, localidad pueblo de Atlapulco, delegación Xochimilco, d.f.",0.1,Si,Si,Si,Si,No
+191,2011,OCAVM,"Río la Verdura a la altura de la calle cruz verde del km 0+000.00 al km180.00, localidad barRío  de San Bartolo, municipio de Ameca, estado de México.",0.18,Si,Si,Si,Si,No
+192,2011,OCAVM,Río San Miguel desde el cruce de la autopista Chamapa-lechería hasta la calle liRío s del cadenamiento 1+645.00 al 2+240.00 ,0.5,Si,Si,Si,Si,No
+193,2011,OCAVM,"Afluente del Río Mixcoac en el tramo a la altura del predio ubicado en Arteaga y Salazar no. 783, lote 6, cadenamiento 0+000.00 al 0+440, localidad el contadero, delegación Cuajimalpa, México, d.f.",0.44,Si,Si,Si,Si,No
+194,2011,OCAVM,"Río Tacubaya a la altura de cerrada del tejocote 21 del km 4+380.00 al km 4+480.00, localidad el contadero, delegación Cuajimalpa, d.f.",0.1,Si,Si,Si,Si,No
+195,2011,OCAVM,Afluente del Río Chico de los Remedios entre las calles nevado y jacarandas cadenamiento 0+000.00 al 0+400.00 ,0.1,Si,Si,Si,Si,No
+196,2011,OCAVM,"Río La Luz del km 0+000 al 0+130, del Afluente 1 del Río La Luz del km 0+000 al 0+400 y de un Subafluente 1 del Afluente 1 del Río La Luz del km 0+020 al 0+360 en el tramo comprendido entre las calles loma grande y jacarandas, localidad lomas de San miguel sur, municipio de Atizapán de Zaragoza, estado de México.",0.7,Si,Si,Si,Si,No
+197,2011,OCAVM,"Río San Miguel en el tramo comprendido entre la calle cerezo y la calle dominicos cadenamiento 0+140.00 al 0+340.00, localidad lomas de San miguel norte, municipio de Naucalpan, estado de México.",0.2,Si,Si,Si,Si,No
+198,2011,OCAVM,"Arroyo  Maritan Afluente del Río Totolica del km 0+000.00al km 0+100.00, localidad las huertas, municipio de Naucalpan, estado de México. ",0.1,Si,Si,Si,Si,No
+199,2011,OCAVM,"Afluente del Río la Colmena del km 0+000 al 0+140 y de un Subafluente del Afluente del Río la colmena del km 0+00 al 0+060, a la altura de la calle Canterbury localidad fraccionamiento condado de Saavedra, municipio de Atizapán de Zaragoza, estado de México. ",0.2,Si,Si,Si,Si,No
+200,2011,OCAVM,"Afluente del Río Chico en un tramo de 1,210 m desde la confluencia con el Río chico cadenamiento 0+000.00 al 1+210.00",1.21,Si,Si,Si,Si,No
+201,2011,OCAVM,Afluente de la Presa Guadalupe a la altura del predio ubicado en av. Agustín de Iturbide  lote 22-Mza-31 col. lomas de tepalcapa del km 0+000.00 al km 0+177.75,0.18,Si,Si,Si,Si,No
+202,2011,OCAVM,"Río el Manzano a la altura del predio denominado xomalintla km 0+000.00 al km 0+360.00, localidad San Vicente, municipio de Texcoco, estado de México.",0.36,Si,Si,Si,Si,No
+203,2011,OCAVM,"Afluente s/n de la Barranca Dolores a la altura del predio ubicado en av. lomas altas no. 253, cadenamiento del km 0+280.00 al 0+400.00, localidad lomas altas, delegación miguel Hidalgo, d.f.",0.12,Si,Si,Si,No,No
+204,2011,OCAVM,"Río Santo Domingo a la altura del ejido San marcos Huixtoco, en el municipio de Chalco, estado de México del cadenamiento 0+000.00 al 0+240.00, localidad el contadero, delegación Cuajimalpa, México, d.f.",0.24,Si,Si,Si,Si,No
+205,2011,OCAVM,"Río el Capulín a la altura del cruce con la carretera las animas-Huehuetoca, localidad barRío  de Ixtapalcalco, municipio de Coyotepec, estado de México.",0.1,Si,Si,Si,Si,No
+206,2011,OCAVM,"Río la Verdura, a la altura de la cabecera municipal del 0+000 al 0+400",0.4,Si,Si,Si,Si,No
+207,2011,OCAVM,"Arroyo  el Romero, en el tramo comprendido entre las calles el capulín y romero del km 0+000.00 al km 0+400.00, localidad barRío  el romero, municipio de Tequixquiac, estado de México.",0.4,Si,Si,Si,Si,No
+208,2011,OCAVM,"Río Jalapango a la altura del cruce con la carretera lechería Texcoco. km. 0+000.00 al 0+280.00, localidad barRío  de San Bartolo, municipio de Atenco, estado de México.",0.28,Si,Si,Si,Si,No
+209,2011,OCAVM,"Canal Río Chico de Tepotzotlán del cadenamiento 1+605.00 al 1+845.00, barRío  de Texcacoa, municipio de Tepotzotlán, estado de México.",0.24,Si,Si,Si,Si,No
+210,2011,OCAVM,"Río el Salado, a la altura del poblado de Tlapanaloya del km. 0+000.00 al km 0+100.00, localidad Tlapanaloya, municipio de Tequixquiac, estado de México.",0.1,Si,Si,Si,Si,No
+211,2011,OCAVM, Río Eslava a la altura de la calle opichen km 1+160.00 al km 1+880.00,0.68,Si,Si,Si,Si,No
+212,2011,OCAVM," Río Papalote  a la altura del poblado de San Bartolo Cuautlalpan,  km 0+000.00 al 0+140.00, localidad San Bartolo Cuautlalpan, municipio de Zumpango, estado de México.",0.14,Si,Si,Si,Si,No
+213,2011,OCAVM," Río Papalote a la altura del poblado de San Bartolo Cuautlalpan km 1+060.00 al km 1+160.00, localidad San Bartolo Cuautlalpan, municipio de Zumpango, estado de México. ",0.1,Si,Si,Si,Si,No
+214,2011,OCAVM," Río Papalote a la altura del poblado de San Bartolo Cuautlalpan  km 0+660.00 al km 0+880.00, localidad de San Bartolo Cuautlalpan, municipio de Zumpango, estado de México. ",0.22,Si,Si,Si,Si,No
+215,2011,OCAVM," Canal Río de la compañía del km 7+245.21 al km7+754.52, localidad de Ayotla, municipio de Ixtapaluca, estado de México.",0.5,Si,Si,Si,Si,No
+216,2011,OCAVM, Río agua caliente del km 0+000 al 0+400 y del Afluente  1 del Río agua caliente del km 0+020 al 0+300,0.4,Si,Si,Si,Si,No
+217,2011,OCAVM, Arroyo  granjas desde su inicio hasta la calle industria textil tres planos cadenamiento 0+000.00 al 1+460.00,1.46,Si,Si,Si,Si,No
+218,2011,OCAVM, Afluente del Río coyotes a la altura del predio del predio ubicado  en la calle Morelos n° 121 del km 0+100.00 al km 0+260.00,0.16,Si,Si,Si,Si,No
+219,2011,OCAVM," Arroyo  sin nombre Afluente del Río San Lucas km 0+000.00 al km 0+180.00, localidad San mateo Xalpa, delegación Xochimilco, d.f.",0.18,Si,Si,Si,Si,No
+220,2011,OCAVM," Afluente del Río el pozo a la altura del fraccionamiento bosque esmeralda del km 0+000.00 al km 0+070.00, localidad bosque esmeralda, municipio de Atizapán de Zaragoza, estado de México.",0.07,Si,Si,Si,Si,No
+221,2011,OCAVM," Afluente del Río San Lucas a la altura de la calle encino. km 0+000.00 al km 0+080.00, localidad pueblo de San mateo Xalpa, delegación Xochimilco, México, d.f.",0.08,Si,Si,Si,Si,No
+222,2011,OCAVM, Canal chiquito en el tramo que atraviesa el barRío  San Pablito km 0+000.00 al km 0+680.00,0.68,Si,Si,Si,Si,No
+223,2011,OCAVM,"Delimitación de zona federal de zona federal del Río San jerónimo a la altura de la avenida luis cabrera y héroes de Padierna del km 1+280.00 al km1+460.00, localidad San jerónimo Lídice, delegación magdalena contreras, d.f.",0.2,Si,Si,Si,Si,No
+224,2011,OCAVM," Río santo domingo, a la altura del poblado de San marcos Huixtoco km 0+000.00 al km 0+473.87, localidad San marcos Huixtoco, municipio de Chalco, estado de México.",0.47,Si,Si,Si,Si,No
+225,2011,OCAVM," Canal Río de la compañía a la altura del tramo comprendido entre la calle Aries y géminis, km 10+427.48 al 10+612.15, localidad San isidro, municipio de Ixtapaluca, estado de México.",0.2,Si,Si,Si,Si,No
+226,2011,OCAVM," Afluente del Río tejocote del km 0+000.00 al km 0+090.00, localidad tres de mayo, municipio Cuautitlán Izcalli, estado de México. ",0.09,Si,Si,Si,Si,No
+227,2011,OCAVM," Río cerro gordo a la altura de la calle Dr. Gustavo Baz km 0+000.00 al km 0+400.00, localidad San toribio temascalapa, municipio de temascalapa, estado de México.",0.4,Si,Si,Si,Si,No
+228,2011,OCAVM," Río Cuautitlán  a la altura del predio ubicado en av. San Jerónimo n°924 lote 3, del cadenamiento 0+500.00 al 0+700.00 ",0.2,Si,Si,Si,Si,No
+229,2011,OCAVM," Arroyo  Lanzarote a la altura de la laguna de Axotlán del km 0+000.00 al km 0+120.00, municipio de Cuautitlán Izcalli, estado de México.",0.12,Si,Si,Si,Si,No
+230,2011,OCAVM, Afluente sin nombre del Río San Javier a la altura de la calle Colima  cadenamiento 0+000.00 al 0+400.00,0.4,Si,Si,Si,Si,No
+231,2011,OCAVM," Afluente a la presa Texcalatlaco a la altura de la av. torres ixtapaltongo # 438 del km 0+440.00 al km 0+546.84, localidad olivar de los padres, delegación Álvaro obregón, México, d.f.",0.12,Si,Si,Si,No,No
+232,2011,OCAVM,"Delimitación de la zona federal de la Barranca bezares a la altura del predio ubicado en 1er retorno de sierra itambe no. 59 del km 0+000 al km 0+060, localidad real de las lomas, delegación miguel Hidalgo, México, d.f.",0.06,Si,Si,Si,Si,No
+233,2011,OCAVM," Río Xinte a la altura del boulevard Arturo Montiel rojas y Daniel delgadillo del km 0+000.00 al km 0+120.00, localidad loma de la cruz, municipio Nicolás romero, estado de México.",0.12,Si,Si,Si,Si,No
+234,2011,OCAVM," Río dolores a la altura del predio ubicado en av. paseo de reforma no. 2310, en la delegación miguel Hidalgo , México, d.f. del cadenamiento 0+000al 0+090, localidad lomas altas, delegación miguel Hidalgo México, d.f.",0.09,Si,Si,Si,No,No
+235,2011,OCAVM," Río San miguel del km 4+640.00 al km 4+780.00, localidad Emiliano zapata, municipio de Atizapán de Zaragoza, estado de México.",0.12,Si,Si,Si,Si,No
+236,2011,OCAVM," Río San jerónimo a la altura de callejón del toro y cruz verde km 3+840.00 al km 3+940.00, localidad lomas quebradas, delegación magdalena contreras, d.f.",0.1,Si,Si,Si,Si,No
+237,2011,OCAVM," Afluente del Río Mixcoac, en el tramo a la altura del predio ubicado en calle la bolsa nº 456 cadenamiento 0+000.00 al 0+480.00",0.48,Si,Si,Si,Si,No
+238,2011,OCAVM, Río el jaral a la altura de la calle gladiolas y arroz  cadenamiento 0+000.00 al 0+750.49 ,0.75,Si,Si,Si,Si,No
+239,2011,OCAVM," Afluente Barranca de los conejos (0+002.74 al 0+517.87), municipio de Atotonilco de tula secciones transversales 0+497.87-0+517.87, localidad ejido conejos, municipio de Atotonilco de tula, estado de Hidalgo. ",0.7,Si,Si,Si,No,No
+240,2011,OCAVM," Río Ameca a la altura de la calle lázaro cárdenas km 0+000.00 al km 0+150.00, localidad barRío  los reyes, municipio de Ameca, estado de México.",0.15,Si,Si,Si,Si,No
+241,2011,OCAVM," Afluente del Río sordo a la altura del predio denominado dorami del km 0+000.00 al km 0+060.00, localidad San Cristóbal Texcalucan, municipio Huixquilucan, estado de México.",0.06,Si,Si,Si,Si,No
+242,2011,OCAVM,"Delimitación de la Zona de protección del Canal Río de córdoba en la colindancia con el predio denominado portal de xaltipa en el municipio de Cuautitlán, estado de México, del km 4+200al km 5+502.52, localidad tlaltepan, municipio de Cuautitlán, estado de México.",0.8,Si,Si,Si,No,No
+243,2011,OCAVM," Río San jerónimo no. 924 lote 3cadenamiento 0+500.00 al 0+700.00, localidad San jerónimo Lídice, delegación magdalena contreras, d.f.",0.2,Si,Si,Si,Si,No
+244,2011,OCAVM, Delimitación de la zona federal de la Barranca de en medio a la altura de predio ubicado en av. fuentes de tritones n° 14 y 16,0.1,Si,Si,Si,No,No
+245,2011,OCAVM," Río los reyes a la altura del inmueble denominado Xomecalcolera km 0+000.00 al km 0+248.74, localidad San Antonio Zoyatzingo, municipio de Ameca, estado de México.",0.24,Si,Si,Si,Si,No
+246,2011,OCAVM," Afluente del Río san Lucas a la altura de la calle encino, km 0+000.00 al km 0+080.00, localidad pueblo de San mateo Xalpa, delegación Xochimilco, México, d.f.",0.08,Si,Si,Si,Si,No
+247,2013,OCAVM,"Cauce y  zona federal de corrientes localizadas dentro de la entidad en el ámbito de competencia del ocavm, para atender demandas ciudadanas . (2013)",3.16,Si,Si,Si,No,No
+248,2013,OCAVM,"zonas de protección de las presas chilesdo, el bosque y Tuxpan (18 km), en las poblaciones de villa de allende, zitacuaro y Tuxpan, sistema Cutzamala",0,Si,Si,Si,Si,No
+249,2013,OCAVM,"Delimitación y restitución de zonas federales en la región valle de México (para dictámenes técnicos de concesiones, peritajes y denuncias) y restitución fotogramétrica para Delimitación de las cuencas la colmena, San mateo y Cuautitlán (22 km).",14.72,Si,Si,Si,Si,No
+250,2013,OCAVM,Subafluente  del Río Texcalatlaco  a la altura del predio ubicado entre las calles el Olivarito y Roberto Río s Elizondo  del km 0+508.56 al 00+840.00 ,0.2,Si,Si,Si,Si,No
+251,2013,OCAVM, Río verde los cuartos a la altura del predio ubicado andador prolongación minas palacio lote 5 Mza 28  del km 0+000.00 al km 0+132.39,0.13,Si,Si,Si,Si,No
+252,2013,OCAVM,Subafluente  del Río la colmena a la altura del predio ubicado castillo de Bristol Mza 110 lt 11 y Mza 118 lote 1 del km 0+020.00 al km 0+160.00,0.14,Si,Si,Si,Si,No
+253,2013,OCAVM,Río Guadalupe del km 3+320 al 3+500 y de un Afluente del km 0+000 al 0+100 a la altura del predio denominado el encino,0.1,Si,Si,Si,Si,No
+254,2013,OCAVM," Afluente  del Río San mateo a la altura del predio ubicado  lote 5 Mza 69, zona 3  del km 0+000.00 al km 0+190.00",0.19,Si,Si,Si,Si,No
+255,2013,OCAVM,Delimitación de la Zona de protección del Canal Río chico de Tepotzotlán a la altura del predio denominado solar ahuehuete del km 0+000.00 al km 0+200.00 ,0.2,Si,Si,Si,Si,No
+256,2013,OCAVM, Afluente  del Río becerra del km 0+451.15 al 0+711.00 y de un Subafluente del Afluente del Río becerra del km 0+000 al 0+140 altura de la calles alabama y wichita lote 1,0.4,Si,Si,Si,Si,No
+257,2013,OCAVM, Canal Apatlaco  a la altura del predio ubicado en la calle Cuauhtémoc y la primera cerrada de Adelaida del km 0+000.00 al km 0+075.54,0.08,Si,Si,Si,Si,No
+258,2013,OCAVM,Afluente  del Río Guadalupe  del km 1+500.00 al 1+740.00 y un Subafluente del km 0+015.89 al 0+080.00 a la altura del predio ubicado en cerrada de Texcalatlaco  predios 4 y 5 Mza 217,0.07,Si,Si,Si,Si,No
+259,2013,OCAVM,Zona de protección del Canal córdoba en el tramo desde la calle el rosal hasta la calle 20 de noviembre cadenamiento  del km 0+000.00 al km 0+500.00,0.5,Si,Si,Si,Si,No
+260,2013,OCAVM, Río hondo a la altura de la colonia Buenavista e independencia  cadenamiento  0+000.00 al 0+540.00,0.54,Si,Si,Si,Si,No
+261,2013,OCAVM," Afluente  del Río San Javier a la altura del predio ubicado en calle Adolfo manfredi # 19, del km 0+000.00 al km 0+140.00",0.14,Si,Si,Si,Si,No
+262,2013,OCAVM," Afluente del Río sordo a la altura de la av. vista real del km 0+020.00 al km 0+513.34 localidad bosque real, municipio Huixquilucan, estado de México.",0.13,Si,Si,Si,Si,No
+263,2013,OCAVM, Río hondo a la altura del predio ubicado en la calle de nevado de Colima lote 2 Mza 7 0+000 al 0+151.51,0.15,Si,Si,Si,Si,No
+264,2013,OCAVM, Río San Lucas en un tramo desde la calle Guadalupe y punto ramirez hasta el vaso regulador San Lucas del km 0+000 al 0+120.00,0.12,Si,Si,Si,Si,No
+265,2013,OCAVM, Río la Colmena del km 0+000 al 0+165.00 y de un Afluente del km 0+000 al 0+110.37 a la altura del predio  ubicado en la calle SilveRío  Pérez y avenida rojo Gómez ,0.3,Si,Si,Si,Si,No
+266,2013,OCAVM, Río San Mateo a la altura del predio ubicado en la calle av. granjas no. 23 del km 2+240.00 al km 2+600.00,0.36,Si,Si,Si,Si,No
+267,2013,OCAVM, Río San Mateo a la altura del predio el tejocote ubicado en la calle almendras sin número del km 0+300.00 al km 0+600.00,0.3,Si,Si,Si,Si,No
+268,2013,OCAVM,Río chico de Tepotzotlán a la altura del predio ubicado en el pueblo de San José huilango del km 0+000.00 al km 0+220.00,0.22,Si,Si,Si,Si,No
+269,2013,OCAVM, Afluente  del Río San pablo  a la altura del cruce de las calles camino a las granjas y Emiliano zapata del km 0+000.00 al km 0+176.74,0.17,Si,Si,Si,Si,No
+270,2013,OCAVM,"Laguna de Caltongo a la altura del predio ubicado en la calle Nuevo León n°135, barRío 18, delegación Xochimilco, d.f",0.1,Si,Si,Si,Si,No
+271,2013,OCAVM," Río Texcoco a la altura del km. 16+000 de la autopista peñón Texcoco, localidad San Pedro Santa Úrsula, municipio de Texcoco, estado de México. ",0.1,Si,Si,Si,Si,No
+272,2013,OCAVM," Afluente del Río San mateo a la altura del predio ubicado en lote 12 Mza 84 zona 3 del km 0+000.00 al km 0+140.00, localidad praderas de San mateo, municipio de Naucalpan de Juárez, estado de México.",0.1,Si,Si,Si,Si,No
+273,2013,OCAVM," Río verde los cuartos a la altura del predio ubicado en av. minas palacio lote 2 Mza 21 del km 0+000 al km 0+143.89, localidad minas palacio, municipio de Naucalpan, estado de México.",0.1,Si,Si,Si,Si,No
+274,2013,OCAVM,"Subafluente de un Afluente del Río Xinte a la altura del predio ubicado en la calle castillo de buckingham no. 20 del km 0+160.00 al km 0+389.56, localidad fraccionamiento condado de Saavedra, municipio de Atizapán de Zaragoza, estado de México",0.1,Si,Si,Si,Si,No
+275,2013,OCAVM," Río Xalpa la altura del predio denominado tlatexcalco, ubicado en la calle misteRío s no. 13 del km 0+000.00 al km 0+234.69, localidad San adres de las peras, municipio Tepetlaoxtoc, estado de México",0.1,Si,Si,Si,Si,No
+276,2013,OCAVM,"Arroyo  Santa cruz en un tramo comprendido desde la calle Tlaxcala hasta la calle San Luis Potosí, km 0+000.00 al 0+416.33, localidad San Francisco, municipio Ixtapaluca, estado de México",0.1,Si,Si,Si,Si,No
+277,2013,OCAVM," Río Amecameca a la altura del predio ubicado en la carretera chalco-mixquic km 2.5 cadenamiento 0+000.00 al 1+204.91del km 0+840 al 1+204.91, localidad rancho San Francisco, municipio Chalco, estado de México",0.1,Si,Si,Si,Si,No
+278,2013,OCAVM," Afluente del Río Verde del km 0+000.00 al 0+414.35 y de un Subafluente del Afluente del Río verde del km  0+014.53 al 0+160.00 a la altura del predio ubicado en calle el Río lote 2 , localidad San rafael Chamapa, municipio Naucalpan de Juárez, estado de México",0.1,Si,Si,Si,Si,No
+279,2013,OCAVM," Río Mambrú a la altura del pueblo de hueypoxtla cadenamiento 0+000.00 al 2+357.49km 0+000.00 al 0+660.00, localidad hueypoxtla, municipio hueypoxtla, estado de México.",0.1,Si,Si,Si,Si,No
+280,2013,OCAVM,"Zona de protección del Río tequilasco, 321.00 metros aguas arriba de la lateral del periférico del km 0+000.00 al 0+312.00, localidad atlamaya, delegación Álvaro obregón, d.f.",0.1,Si,Si,Si,No,No
+281,2013,OCAVM,"Barranca la Armella, a la altura del predio ubicado en lote 9 Mza 17, zona 2 cadenamiento 0+260.00 al 0+680.00, localidad Cuautepec ii, delegación Gustavo a. madero, d.f. ",0.1,Si,Si,Si,Si,No
+282,2013,OCAVM," Afluente del Río San Juan a la altura del inmueble denominado los colorines ubicado en la calle Jiménez cantú km 0+000.00 al 0+420.00, localidad Santa maría cozotlan, municipio de Teotihuacán, estado de México.",0.1,Si,Si,Si,Si,No
+283,2013,OCAVM," Afluente del Río San mateo a la altura del predio ubicado en lote 5 Mza 69 zona 3 del km 0+000 al km 0+190, localidad praderas de San mateo, municipio de Naucalpan, estado de México. ",0.19,Si,Si,Si,Si,No
+284,2013,OCAVM,Río Guadalupe del km 3+320 al 3+500 y de un Afluente del km 0+000 al 0+100 a la altura del predio denominado el encino,0.18,Si,Si,Si,Si,No
+285,2013,OCAVM," Río San Francisco a la altura de la colonia el tablón, cadenamiento 0+000.00 al 0+375.71.00, localidad el tablón, municipio de Ixtapaluca, estado de México",0.04,Si,Si,Si,Si,No
+286,2013,OCAVM," cauce Guadalupe en colindancia con el predio de av. desierto de los leones no. 4373, del km 1+140 al 1+500, localidad lomas de Tetelpan, delegación Álvaro obregón, d.f.",0.04,Si,Si,Si,Si,No
+287,2013,OCAVM," Río esclavo en el tramo barRío   de San Vicente el bajo, en el municipio de Tepotzotlán, estado de México, localidad barRío  de San Vicente el bajo, municipio de Tepotzotlán, estado de México",0.1,Si,Si,Si,No,No
+288,2013,OCAVM," Río Texcalatlaco del km 0+000 al 0+200,  del Afluente 1 del km  0+001.90 al 0+118.71,  del Subafluente del Afluente 1 km 0+003.61 al 0+100  y del Afluente 2 del km 0+002.30 al 0+140, a la altura de los predios ubicados en av. desierto de los leones 5760 y 5886.",4,Si,Si,Si,No,No
+289,2013,OCAVM," Río Miraflores en el tramo desde la calle jazmín hasta la calle gardenia cadenamiento 0+000 al 0+480localidad Miraflores, municipio de Ixtapaluca, estado de México",0.5,Si,Si,Si,Si,No
+290,2013,OCAVM," Afluente del Río Cóporo del km 0+120.00 al 0+520.00, del Subafluente 1 del Afluente del Río Cóporo del km 0+023.21 al 0+460.00 y del Subafluente 2 del Afluente del Río Cóporo del km 0+036.95 al 0+260.00, localidad lomas de Atizapán, municipio de Atizapán de Zaragoza, estado de México",1,Si,Si,Si,Si,No
+291,2013,OCAVM," Afluente  del Río Xinte a la altura de la zona errante del km 0+000.00 al km 0+160.00, localidad Santa maría Mazatla, municipio Jilotzingo, estado de México",0.15,Si,Si,Si,Si,No
+292,2013,OCAVM," Afluente del Río Papalotla a la altura de la av. empacadora entre las calles potrero y Juárez, cadenamiento 0+000.00 al 0+400.00, localidad concepción Jolalpa, municipio de Tepetlaoxtoc, estado de México",0.4,Si,Si,Si,Si,No
+293,2013,OCAVM," Río chiquito a la altura de la calle Zacatecas del km 0+000.00 al km 0+100.00, localidad la colmena, municipio Nicolás romero, estado de México.",0.1,Si,Si,Si,Si,No
+294,2013,OCAVM," Río el salto a la altura de la calle Benito Juárez del km 0+000.00 al km 1+135.59, localidad Tequixquiac, municipio Tequixquiac, estado de México ",1.13,Si,Si,Si,Si,No
+295,2013,OCAVM," Afluente del Río San Juan la altura del predio ubicado en calle gladiolas s/n, cadenamiento 0+000.00 al 0+616.07, localidad San Antonio de las palmas, municipio de San Martín de las pirámides, estado de México. ",0.6,Si,Si,Si,Si,No
+296,2013,OCAVM," Río Coatepec a la altura de la calle prolongación Hidalgo del km 0+000.00 al km 0+324.31, localidad presidentes, municipio San Vicente Chicoloapan, estado de México",0.3,Si,Si,Si,Si,No
+297,2013,OCAVM," Río Santiago a la altura del cruce con la calle cedro ( camino al panteón ) km 0+000.00 al km 0+167.84, localidad San mateo Jalpa, delegación Xochimilco, d.f.",0.16,Si,Si,Si,Si,No
+298,2013,OCAVM," Río chico a la altura predio ubicado en la calle Río de echegaray lote e Mza d cadenamiento 0+000.00 al 0+400.00, localidad San Juan Totoltepec, municipio de Naucalpan, estado de México",0.4,Si,Si,Si,Si,No
+299,2013,OCAVM," Río San buenaventura   a la altura del predio denominado Ameyalco, ubicado en la calle arenal del km 0+000.00 al km 00+130.12, localidad magdalena Petlacalco, delegación Tlalpan, delegación Tlalpan, d.f.  ",0.13,Si,Si,Si,Si,No
+300,2013,OCAVM," Canal el molino a la altura del predio denominado el solar km 0+000.00 al km 0+ 200.00, localidad barRío  de San Bartolo, municipio de Tultitlán, México, d.f.",0.21,Si,Si,Si,Si,No
+301,2013,OCAVM, Canal Acalote   a la altura del predio ubicado en la calle Nezahualcóyotl n° 104 ,0.1,Si,Si,Si,Si,No
+302,2013,OCAVM, Canal Acalote   a la altura del predio ubicado en la calle enebros n° 21 ,0.07,Si,Si,Si,Si,No
+303,2013,OCAVM, Río el Borracho a la altura del predio ubicado en calle las flores n° 195 del km 5+640.00 al km 5+860.00,0.2,Si,Si,Si,Si,No
+304,2013,OCAVM,Delimitación de zona federal  del Arroyo  la Estrella a la altura de la calle Arroyo  la estrella s/n antes camino viejo del barRío  Santa del km 0+000.00 al km 0+211.87,0.21,Si,Si,Si,Si,No
+305,2013,OCAVM,Delimitación de zona federal  del Río la Colmena a la altura del predio ubicado en división del norte s/n km 0+000.00 al km 0+300.00,0.3,Si,Si,Si,Si,No
+306,2013,OCAVM, Afluente  de la Barranca el Muerto  a la altura del predio denominado chipico del km 0+000.00 al km 0+240.00,0.24,Si,Si,Si,Si,No
+307,2013,OCAVM,"Barranca Tetelpan, Afluente del Río Guadalupe a la altura del predio ubicado en la av. ,desierto de los leones en el pueblo de Tetelpan del km 0+280.00 ;ai km 0+580.00, localidad el encino, delegación Alvaro obregón, d.f.",0.24,Si,Si,Si,Si,No
+308,2013,OCAVM," Afluente del Río San Lorenzo a la altura del pueblo de Santa Maria maquixco del km 0+000.00 al km 0+240.00 localidad barRío  puxtla, municipio de San Juan Teotihuacán, estado de México.",0.24,Si,Si,Si,Si,No
+309,2013,OCAVM," Afluente del Río San Francisco del km 0+000.00 al km 0+209.20, localidad San Francisco Acuautla, municipio de Ixtapaluca, estado de México.",0.2,Si,Si,Si,Si,No
+310,2013,OCAVM,"Proyecto de  Río Santo Domingo a la altura del Pueblo de San Marcos Huixtoco, del Km 0+000.00 al km 0+311.02",0.3,Si,Si,Si,Si,No
+311,2013,OCAVM," Río la Colmena a la altura del predio ubicado en el lote terreno 70 a, no. 29 deón km 0+000.00 al km 0+200.00, localidad la colmena, municipio de Nicolás romero, estado de México.",0.2,Si,Si,Si,Si,No
+312,2013,OCAVM," Río Xido a la altura de manantial del pueblo de San luis ayuca del km 0+000.00 al km 0+197.33, localidad San luis ayuca, municipio Santa ana Jilotzingo estado de México.",0.2,Si,Si,Si,Si,No
+313,2013,OCAVM," Río la Colmena a la altura de la calle cda. de las huertas del' km 0-1-000.00 al km 0+280.00, localidad loma de las cruz. Municipio Nicolás romero, estado de México.",1.3,Si,Si,Si,Si,No
+314,2013,OCAVM," Afluente del Río San Pedro a la altura del predio ubicado en la calle segunda cerrada de bugambilias del km 0+000.00 al km 0+190.00, localidad libertad, municipio Nicolás romero, estado de México.",0.2,Si,Si,Si,Si,No
+315,2013,OCAVM, Canal Río de la compañía  del km 0+000 al 3+350 km 1+650.00 al km 3+350.00,3.35,Si,Si,Si,Si,No
+316,2013,OCAVM,"Afluente  del Río hondo a la altura del predio denominado tepetlapa, ubicado en avenida Juarez s/n del km 0+000.00 al km 0+247.64",0.25,Si,Si,Si,Si,No
+317,2013,OCAVM, Canal Río de la compañía en el tramo comprendido entre la calle miguel alemán  hasta la av. bordo de Xochiaca cadenamiento 119+065.700 al 120+065.700 km 119+582.777 al 120+065.700,1,Si,Si,Si,Si,No
+318,2013,OCAVM," Afluente del Río verde los cuartos cadenamiento 0+000.00 al 0+090.00 localidad mancha III, municipio de Naucalpan, estado de México.",0.09,Si,Si,Si,Si,No
+319,2013,OCAVM," Río San miguel en el municipio de Atizapán de Zaragoza. Estado de México del km 3+540.00 al km 4+080.00 localidad de Santiago tepalcapa iii.  Municipio de Atizapán de Zaragoza, estado de México. ",0.6,Si,Si,Si,Si,No
+320,2013,OCAVM, Río eslava a la altura del predio ubicado en la calle tenabo n° 7 km 0+940.00 al km 1+220.00,0.28,Si,Si,Si,Si,No
+321,2013,OCAVM, Afluente del Río chico de los remedios cadenamiento 0+000.00 al 0+060.00. Localidad las huertas. Municipio de Naucalpan. Estado de México. ,0.06,Si,Si,Si,Si,No
+322,2013,OCAVM," Río puente colorado a la altura del predio ubicado el calzada de las águilas n° 1,265 del km 1+660.00 al km 1+980.00",0.32,Si,Si,Si,Si,No
+323,2013,OCAVM,  Afluente del Río Cuautitlán a la altura de la av. Quetzalcóatl 'del km 0+000.00 al km 0+175.44,0.18,Si,Si,Si,Si,No
+324,2013,OCAVM, Río Cóporo  entre la avenida Adolfo López mateos y calle pioneros del cooperativismo del km 2+620.00 al km 2+980.00,0.36,Si,Si,Si,Si,No
+325,2013,OCAVM," Río Cóporo entre la avenida Adolfo López mateos y calle pioneros cooperativos, del km 2+260 al 2+980",0.7,Si,Si,Si,Si,No
+326,2013,OCAVM, Afluente  del Río San mateo a la altura del predio ubicado en prolongación de perote del km 0+000.00 al km 0+400.00,0.4,Si,Si,Si,Si,No
+327,2013,OCAVM,"Delimitación de la zona federal  de la Barranca atzoyapan a la altura de la calle prolongación lázaro cárdenas , del km 2+520.00 al 2+820.00",0.3,Si,Si,Si,Si,No
+328,2013,OCAVM," Afluente de la presa Tarango, del km 0+263.42 al 0+620.00 ",0.58,Si,Si,Si,Si,No
+329,2013,OCAVM, Río Tarango la altura del predio ubicado en la calle gipaetos n° 17 del km 2+100.00 al km 2+440.00,0.33,Si,Si,Si,Si,No
+330,2013,OCAVM," Afluente del Río Tacubaya a la altura del predio ubicado en la calle prolongación Juárez s/n esquina cerrada de Juárez del km 0+020.00 al km 3+160.00, localidad las tinajas, delegación Cuajimalpa, México, d.f.",3.1,Si,Si,Si,No,No
+331,2013,OCAVM," Afluente del Río Cóporo del km 0+640.00 al 0+876.50 y de un Subafluente del Afluente del Río Cóporo del km 0+009.56 al 0+240.00 entre las calles Ignacio Zaragoza e Ixtapaluca, localidad lomas de Atizapán de Zaragoza, municipio de Atizapán de Zaragoza, estado de México",0.5,Si,Si,Si,Si,No
+332,2013,OCAVM," Afluente del Río San mateo del km 0+000.00 al 0+408.66 y de un Subafluente del Afluente del Río San mateo del km 0+013.28 al 0+200.00 a la altura de la calle Río blanco, localidad la presa, municipio de Naucalpan de Juárez, estado de México.",0.5,Si,Si,Si,Si,No
+333,2013,OCAVM," Río San Juan a la altura de la av. 16 de septiembre entre los poblados Coanalan y Chimalpa del km 0+000.00 al km 0+215.23, localidad coanalan y Chimalpa, municipio de Acolman, estado de México",0.12,Si,Si,Si,Si,No
+334,2013,OCAVM," Río santo domingo a la altura del reclusoRío  sur ubicado en la calle circuito Javier piña y palacios s/n del km 0+000.00 al 0+440.00, localidad San mateo Xalpa, delegación Xochimilco, d.f.",0.44,Si,Si,Si,Si,No
+335,2013,OCAVM," Afluente del Río San Pedro a la altura del predio ubicado en la calle 3ra cerrada de 5 de mayo del km 0+000.00 al 0+408.76, localidad Zaragoza, municipio Nicolás romero, estado de México. ",0.48,Si,Si,Si,Si,No
+336,2013,OCAVM," Arroyo  sin nombre a la altura del predio ubicado en la calle diligencias no. 6 km 0+000.00 al 0+420.00, localidad magdalena Petlacalco, delegación Tlalpan, d.f.",0.42,Si,Si,Si,Si,No
+337,2013,OCAVM,"Barranca la armella a la altura de la calle armando Melgoza entre Pedro infante y Nicandro castillo, cadenamiento 0+000.00 al 0+400.00, localidad Cuautepec i, delegación Gustavo a. madero, d.f.",0.4,Si,Si,Si,Si,No
+338,2013,OCAVM,"Barranca granjas a la altura del predio ubicado av. de las granjas no. 2, cadenamiento 0+000.00 al 0+440.00, localidad mártires de Río blanco, municipio de Naucalpan de Juárez, estado de México. ",0.44,Si,Si,Si,Si,No
+339,2013,OCAVM," Afluente de la presa el capulín a la altura del predio denominado Nextlalpan, cadenamiento 0+000.00 al 0+480.00, localidad Santa maría Maquixco, municipio Temascalapa, estado de México ",0.48,Si,Si,Si,Si,No
+340,2013,OCAVM,"Delimitación de zona federal de n Afluente del Río becerra a la altura de la calle Río San borja y av. principal del km 1+160.00 al km 1+400.00, localidad golondrinas, delegación Álvaro obregón, México, d.f.",0.24,Si,Si,Si,Si,No
+341,2013,OCAVM," Río Texcalatlaco a la altura del andador salvador Trejo ubicado en av. San Bernabe km 2+920.00 al km 3+240.00, localidad el maestro, delegación magdalena contreras, México, d.f.",0.3,Si,Si,Si,Si,No
+342,2013,OCAVM," Río Barrilaco a la altura del predio ubicado en la calle sierra ventana no. 378 km 1+740.00 al km 1+960.00, localidad lomas de Chapultepec, delegación miguel Hidalgo, México, d.f.",0.2,Si,Si,Si,Si,No
+343,2013,OCAVM," Afluente del Río el borracho a la altura del camino antiguo a Chimalpa del km 2+040.00 al km 2+300.00, localidad comunidad de zentlapatl, delegación Cuajimalpa, México, d.f.",0.3,Si,Si,Si,Si,No
+344,2013,OCAVM," Subafluente del Afluente del Río Guadalupe a la altura del predio del predio ubicado en calle centenaRío . 16 del km 0+900.00 al km 1+220.00, localidad paraje el caballito, delegación Álvaro obregón, México, d.f.",0.32,Si,Si,Si,Si,No
+345,2013,OCAVM," Afluente del Río San Ángel  Inn a la altura de cda. de agapando 1813 del km 0+500  al 0+620, localidad torres de potrero, delegación Álvaro obregón, México, d.f.",0.12,Si,Si,Si,Si,No
+346,2013,OCAVM," Río Totolica a la altura del predio ubicado en el lote 9 Mza 224 de la calle pino Suarez km 0+000.00 al km 0+180.00, localidad San Lorenzo Totolica, municipio de Naucalpan, estado de México",0.18,Si,Si,Si,Si,No
+347,2013,OCAVM," Río de las Avenidas a la altura del fraccionamiento los almendros del km 0+000.00 al km 0+160.00, localidad Tizayuca, municipio de Tizayuca, entidad de Hidalgo",0.15,Si,Si,Si,Si,No
+348,2013,OCAVM," Afluente 1 del Río chiquito del km 0+011.12 al 0+254.81 y del Afluente 2 del Río chiquito del km 0+014.50 al 0+312.19 a la altura del fraccionamiento bulevares del bosque, localidad Nicolás romero, municipio Nicolás romero, estado de México.",0.5,Si,Si,Si,No,No
+349,2013,OCAVM,"Cañada los Helechos, a la altura del predio ubicado en paseo tolsa, lt. 6, Mza. 8  oriente",0.8,Si,Si,Si,No,No
+350,2018,OCAVM,"Río Hueyetla, Santa Fé, Delegación Álvaro obregon, del km 0+000 al km 1+960 ",1.96,Si,Si,Si,No,No
+351,2013,OCAVM, Río Chiquito a la altura del fraccionamiento bulevares del bosque cadena miento 0+000. ai3+179.49 km ,3.17,Si,Si,Si,No,No
+352,2013,OCAVM," Afluente del Río Tecamachalco del km 0+000.00 al 0+099.52 del Subafluente 1 del Afluente del Río Tecamachalco del cadenamiento 0+005.82 al 0+120.00 y del Subafluente 2 del Afluente del Río Tecamachalco del km 0+006.19 al 0+080.00 a la altura del predio ubicado en la calle bosques de tejocotes no. 134 lote11, localidad bosques de las lomas, delegación Cuajimalpa, d.f.",0.1,Si,Si,Si,No,No
+353,2013,OCAVM, Río Hondo a la altura del predio ubicado en la calle Andres Quintana Roo esquina con Nava. Del km 0+000.00 al km 0+173.01,0.17,Si,Si,Si,Si,No
+354,2014,OCAVM,"Levantamiento topográfico de los Canales Tuxpan-el bosque y el Canal Donato guerra en el tramo comprendido entre el vaso Donato guerra (20 planos)Levantamiento topográfico del portal de entrada del túnel agua escondida, sistema Cutzamala, estados de México y Michoacán.",54.33,Si,Si,Si,Si,No
+355,2014,OCAVM,"Delimitación de la zona federal de los Río s de oriente que confluyen en el lago de Texcoco (Chapingo, Texcoco y San Bernardino), estado de México. (62 planos) ",110.12,Si,Si,Si,Si,No
+356,2014,OCAVM," Río San buenaventura, delegación Tlalpan, distrito federal.(130 planos)",13.64,Si,Si,Si,Si,Si
+357,2014,OCAVM," Afluente del Río Tacubaya a la altyra del predio ubicado en la calle vasco de Quiroga no. 4001, del km 0+320.00 al km 0+620.00, localidad Santa fe, delegación Cuajimalpa, México, d.f.",0.3,Si,Si,Si,Si,No
+358,2014,OCAVM," Río San Juan Teotihuacán, en los municipios de Teotihuacán, Acolman, Tezoyuca y San salvador Atenco, estado de México. (250 planos) 354 kilómetros",260,Si,Si,Si,Si,No
+359,2014,OCAVM,"Delimitación de la Zona de protección de los Canales del distrito de riego Cuautitlán de la pila real de atlamica, estado de México y delimitación y restitución de zonas federales en la región valle de México (para dictámenes técnicos de concesiones, peritajes y denuncias), año 2014.(70 pila real 65 sitios)",60.44,Si,Si,Si,No,No
+360,2014,OCAVM, Canal de Tuxpan sistema del Cutzamala,22.08,Si,Si,Si,No,No
+361,2014,OCAVM, Río Guadalupe,0.47,Si,Si,Si,No,No
+362,2013,OCAVM, Subafluente de un Afluente del Río San buenaventura a la altura del predio ubicado el final de la 3a cerrada de pirámide ,0.1,Si,Si,Si,Si,No
+363,2013,OCAVM, Emisor poniente en la colindancia con el predio denominado el triangulo ,0.1,Si,Si,Si,No,No
+364,2013,OCAVM," Río Hondo a la altura del predio ubicado en la calle San adres municipio de Huixquilucan, estado de México.",0.17,Si,Si,Si,Si,No
+365,2013,OCAVM,"Barranca del Moral a la altura del predio ubicado en olivar de los padres no.849. Localidad olivar de los padres, del. Alvaro obregón, México D.F",0.15,Si,Si,Si,No,No
+366,2013,OCAVM," Río Moritas desde el km 3+920 al km 4+040, localidad primero de septiembre municipio de Atizapán de Zaragoza, Edo de Mex.",0.15,Si,Si,Si,Si,No
+367,2013,OCAVM," Río San Lucas a la altura del predio ubicado en tlayecas s/n de la delegación Xochimilco, México, d.f 0+000 AL KM 0+488.16.",0.49,Si,Si,Si,Si,No
+368,2013,OCAVM, Río Frío la altura del pueblo de Río fRío del km 0+000 al 0+420,0.4,Si,Si,Si,Si,No
+369,2013,OCAVM, Canal denominado Caltongo la altura del  paraje puente titla ave Nuevo León # 166,0.1,Si,Si,Si,Si,No
+370,2014,OCAVM, Afluente del Río Borracho a la altura del predio ubicado en el antiguo camino a chimalapa No. 184 km 2+100.00 al 2+380.00,0.1,Si,Si,Si,Si,No
+371,2014,OCAVM," Río San Francisco a la altura del cruce de la carretera amecameca-ixtapaluca y la autopista México Puebla , localidad Ixtapaluca de Atizapán, edo. de México 0+000.00 al km 0+588.99",0.58,Si,Si,Si,Si,No
+372,2014,OCAVM," Afluente del Afluente del Río Guadalupe a la altura del predio ubicado en la calle vasco de Quiroga km 0+000 al 0+400localidad de aplicación Emiliano zapata, municipio de Atizapán de Zaragoza, edo. de méx.",0.4,Si,Si,Si,Si,No
+373,2014,OCAVM, Río Tecamachalco a la altura del predio ubicado en sierra 'vm-gt-2140 'amatepec no. 321 km 0+000.00 al km 0+240.00. localidad lomas de Chapultepec • delegación miguel Hidalgo,0.24,Si,Si,Si,Si,No
+374,2014,OCAVM, Afluente del Río San pablo a la altura del predio denominado virreyes localidad Jorge Jiménez cantú. municipio Nicolás bravo. estado de México. km 0+015.36 al 1+156.02,1.14,Si,Si,Si,Si,No
+375,2014,OCAVM, Arroyo  los Cajones Afluente del Río tlalnepantla km 0+000.00 al km 0+ 712.50. localidad bella vista. municipio de Atizapán de Zaragoza. estado de México.,0.71,Si,Si,Si,Si,No
+376,2014,OCAVM, Afluente 1 del arroyo  los cajones. km 0+016.06 al km 0+222.49. localidad bella vista. municipio de Atizapán de Zaragoza. estado de México.,0.21,Si,Si,Si,Si,No
+377,2014,OCAVM, Afluente 2 del arroyo  los cajones. km 0+012.70 al km 0+695.77. localidad bella vista. municipio de Atizapán de Zaragoza. estado de México.,0.68,Si,Si,Si,Si,No
+378,2014,OCAVM, Afluente 3 del arroyo  los cajones. km 0+000.00 al km 0+765.22. 2 hojas localidad bella vista. municipio de Atizapán de Zaragoza. estado de México.,0.77,Si,Si,Si,Si,No
+379,2014,OCAVM, Río Coxcacoaco km 25 de la carretera federal los reyes-lechería. municipio de Texcoco de mora. estado de México. del km 0+000.00 al km 0+440.00. localidad Texcoco. municipio de Texcoco. estado de México.,0.44,Si,Si,Si,No,No
+380,2014,OCAVM," Río Santa Teresa, afluente del Río magdalena. cadenamiento 0+305.00 al 0+130.00. colonia Santa teresa. delegación magdalena contreras",0.18,Si,Si,Si,No,No
+381,2014,OCAVM," Río San Joaquín a la altura del predio cruz verde no. 9 km 3+060 al 3+600.00 localidad lomas quebrada, delegación magdalena contreras, México d.f.",0.54,Si,Si,Si,Si,No
+382,2014,OCAVM," Río Coyotes a la altura del cruce de las calles palma y hortensia del km 4+260 al 4+552.64, localidad lomas quebrada, delegación magdalena contreras, México d.f.",0.29,Si,Si,Si,Si,No
+383,2014,OCAVM," Río Verdura a la altura del predio ubicado en la calle insurgentes s/n km 0+000 al km 0+165.76, localidad caltenco, municipio de Amecameca, edo. de México.",0.17,Si,Si,Si,Si,No
+384,2014,OCAVM," Canal San Marcos a la altura del predio ubicado ben 4a cda de encinas s/n, localidad San marco, delegación magdalena contreras.",0.6,Si,Si,Si,No,No
+385,2014,OCAVM, Río Moritas a la altura de la calle Fernando montes de oca s/n esq. Río moritas del km 3+590.00 al km 3+970.00,0.38,Si,Si,Si,Si,No
+386,2014,OCAVM, Río Guadalupe a la altura del predio ubicado en la calzada al desierto de los leones no. 4375del km 1+320.00 al km 1+48000. localidad lomas de los ángeles de tetelpa delegación Alvaro obregón. d.f.,0.16,Si,Si,Si,Si,No
+387,2014,OCAVM, Río Chico a la altura del predio ubicado en la calle Río de Echegaray lote eMza d. cadenamiento 0+000.00 al 0+400.00. localidad San Juan Totoltepec. municipio de,0.4,Si,Si,Si,Si,No
+388,2014,OCAVM, Subafluente de un Afluente del Río San buena ventura a la altura del predio ubicado el final de la 3ra cerrada de pirámide km 0+000 00 al km 0+153.63 localidad santo tomas Ajusco. Delegación Tlalpan. México. d.f.,0.15,Si,Si,Si,Si,No
+389,2014,OCAVM, Afluente del Arroyo  xochitla del cadenamiento 0+000.00 al 0+274.69 y del Subafluente del Afluente del Arroyo  xochitla del cadenamiento 0+024.57 al 0+240.00 a la altura del predio ubicado en calle Mauricio Gómez no 145 casi esquina Jaime Saldívar localidad BerRío zábal.,0.49,Si,Si,Si,Si,No
+390,2014,OCAVM, Río Avenidas de pachuca a la altura del pueblo de tepojaco del km 0+000.00 al km 0+140.00. localidad tepojaco. municipio de tizayuca. estado de Hidalgo.,0.14,Si,Si,Si,Si,No
+391,2014,OCAVM," Subafluente del Río Texcalatlaco a la altura del predio ubicado en andador malva Mza lolote 8. esquina cañada colina km 0+100.00 al km 0+380.00 localidad rincón de la bolsa. delegación Álvaro Obregón. México, d.f.",0.28,Si,Si,Si,Si,No
+392,2014,OCAVM, Canal Caltongo a la altura del predio denominado paraje puente ubicado en la av. Nuevo León no 166. localidad barRío  Caltongo. delegación Xochimilco. México. d.f.,0.1,Si,Si,Si,Si,No
+393,2014,OCAVM, Afluente del Río Papalotla a la altura del predio ubicado entre las calles potrero y la noria km 06+000.00 al km 0+157 73. localidad la concepción,0.16,Si,Si,Si,Si,No
+394,2014,OCAVM, Río Hondo a la altura  del cárcamo denominado industria nacional ubicado en calzada de las armas esquina industria nacional del km 0+000.00 al 0+160.000,0.16,Si,Si,Si,Si,No
+395,2014,OCAVM, Afluente del Río jerusalen a la altura del predio denominado tepapay ubicado a un costado de la autopista a cuautla km 0+000.00 al 0+100.00 localidad San Antonio. municipio de Amecameca. estado de México,0.1,Si,Si,Si,Si,No
+396,2014,OCAVM," Afluente del Río Jerusalén del km 0+000.00 al 0+222 36 y de un Subafluente del Afluente del Río Jerusalén del km 0+008 68 al 0+094.70.00 a la altura del predio ubicado a un costado de la autopista a cuautla en un camino sin nombre, localidad San Antonio. municipio de Amecameca.",0.3,Si,Si,Si,Si,No
+397,2014,OCAVM, Subafluente del Afluente del Río Tlalnepantla a la altura del predio ubicado en puerta de granada 19 km 0+000.00 al km 0+068.08 localidad estadía. municipio de Atizapán de Zaragoza. estado de México,0.07,Si,Si,Si,Si,No
+398,2014,OCAVM, Río Frío a la altura del pueblo de Río fRío cadenamiento 0+000 00 al 0+420.00 localidad Río fRío . municipio de Ixtapaluca. estado de México,0.42,Si,Si,Si,Si,No
+399,2014,OCAVM,Río San Francisco a la altura del denominado partidor de agua del km 0+000.00 al km 0+180.00,0.75,Si,Si,Si,Si,No
+400,2014,OCAVM," Afluente 157 del Río San Javier 0+020.86 al 0+340.00 localidad México nuevo, municipio de Atizapán de Zaragoza  vm-dt-2133",0.31,Si,Si,Si,Si,No
+401,2014,OCAVM, Río buenaventura a la altura del predio ubicado en la calle cerrada de liRío no. 13en el tramo 0+000 al 0+120.0,0.12,Si,Si,Si,No,No
+402,2014,OCAVM," Río San pablo, a la altura del predio denominado virreyes, localidad Jorge Jiménez cantú, municipio Nicolás bravo, estado de México, km 0+000.00 al 1+306.64",1.3,Si,Si,Si,Si,No
+403,2014,OCAVM, Afluente del Río Papalotla la altura del predio ubicado entre las calles potrero y la noria km 0+000.00 al km  0+159.26,0.15,Si,Si,Si,Si,No
+404,2017,OCAVM," Río Puente Colorado, Aguila Real",1.6,Si,Si,Si,No,No
+405,2017,OCAVM, Río Dolores ,4.53,Si,Si,Si,Si,No
+406,2017,OCAVM," Río Guadalupe, del km 0+000.00 al km 0+209.79. VM-DT-2211-1",0.21,Si,Si,Si,Si,Si
+407,2017,OCAVM, Afluente del río Becerra del km 0+000.00 al 0+793.01 (VM-DT-2212),0.79,Si,Si,Si,Si,Si
+408,2017,OCAVM,"Barranca Pachuquilla del cad. 0+000 al cad. 0+300 Cerrada de Arteaga y Salazar No.157 Col. Contadero, Del. Cuajimalpa de Juarez, Cp:05500 CDMX y un Afluente de la Barranca Pachuquilla del cad. 0+011.08 al cad. 0+310",0.6,Si,Si,Si,Si,No
+409,2017,OCAVM,"Río Tecamachalco  del km 0+000.00 al km 0+419.48 y un Afluentedel Río Tecamachalco del  km 0+010.15 al km 0+339.81, a la altura del predio ubicado en carretera México-Toluca Edo Mex N° 4547 VM-DT-2206",0.75,Si,Si,Si,Si,No
+410,2017,OCAVM,Río Hondo de Tepotzotlán en colindancia con el predio El RosaRío  km 0+000 al 1+040.00 VM-DT-2208,"	1.04",Si,Si,Si,Si,No
+411,2019,Guerrero," Afluente 5, municipio de Teloloapan, Gro. Del km 0+001 al km 0+440",0.44,Si,Si,Si,Si,No
+412,2019,Guerrero," Afluente 4, municipio de Teloloapan, Gro. Del km 0+010 al km 0+119",0.11,Si,Si,Si,Si,No
+413,2019,Guerrero," Afluente 3, municipio de Teloloapan, Gro. Del km 0+010 al km 0+590",0.58,Si,Si,Si,Si,No
+414,2019,Guerrero," Afluente 2, municipio de Teloloapan, Gro. Del km 0+010 al km 0+450",0.44,Si,Si,Si,Si,No
+415,2019,Guerrero," Afluente 1, municipio de Teloloapan, Gro. KM 0+011 AL KM 0+260",0.25,Si,Si,Si,Si,No
+416,2019,Guerrero," Arroyo  El Chicalote, municipio de Teloloapan, Gro. Del km 0+000 al km 0+871",0.87,Si,Si,Si,Si,No
+417,2017,OCAVM,Barranca Calacoaya y sus Afluentes en colindancia con las calles Cañada y Golondrinas del Km 0+000.00 al Km 0+710.00. Afluente 1 del Km 0+000.00 al Km 0+040.00 Afluente 2 del Km 0+000.00 al Km 0+220.00  Edo. Mex VM.-DT-2213,0.97,Si,Si,Si,Si,No
+418,2018,OCAVM,"Proyecto de delimitación de zona federla, del Río Sa Joaquín, del km 0+000al km 0+514.89 a la altura del predio ubicado en Av. Eucalipto No. 23 Colonia Jesús del Monte, municipio de Huixquilucan, Estado de México",0.51,Si,Si,Si,Si,No
+419,2018,OCAVM," Río San Joaquín, a la altura  de los lotes 73 y 74 del Rancho Jesús del Monte, del predio ubicado en Av. Jesús del monte S/N del km 0+000.00 al km 0+400, localidad de Jesús del Monte, Huixquilucan, Estado de México",0.4,Si,Si,Si,No,No
+420,2018,OCAVM,"Río Tepotzotlán, en la colindancia con el predio El RosaRío , en un tramo del km 0+000.00 al 1+040.00, localizado en el BarRío  Texcacoa, Municipio de Tepotzotlán, Estado de México. (VM-DT-2208)",1.04,Si,Si,Si,No,No
+421,2018,OCAVM,"Río Tecamachalco a la altura del predio ubicado en la calle Fresnos N° 76 del km 0+000.00 al km 0+160.00"" CDMX Del. Cuajimalpa Colonia Campestre Palo Alto",0.16,Si,Si,Si,No,No
+422,2018,OCAVM,"Barranca El Yaqui 0+000 al 0+155, localizado en la ciudad de México",0.16,Si,Si,Si,No,No
+423,2017,OCAVM,"Afluente del Río Mixcoac, en su colindancia con el predio Cumbres de Santa Fe, ubicado en la Av. Paseo del Parque, colonia San Mateo Tlaltenango, Delegación Cuajimalpa (VM-DT-2209)",0.18,Si,Si,Si,Si,Si
+424,2017,OCAVM, Río Puerta Grande,1.55,Si,Si,Si,Si,No
+425,2014,OCAVM, Subafluente del Río Chico en la colonia suteym el Río chico en el municipio de Naucalpan de Juárez. estado de México,0.49,Si,Si,Si,Si,No
+426,2014,OCB,Río Chalma,15.36,Si,Si,Si,Si,No
+427,2014,OCB,Río Chalma,19.23,Si,Si,Si,Si,No
+428,2014,OCB,Río Yautepec,18.23,Si,Si,Si,Si,No
+429,2014,OCB,Río Yautepec,22.53,Si,Si,Si,Si,No
+430,2014,OCB,Río Balsas,35.96,Si,Si,Si,No,Si
+431,2016,OCB, Lago de Tequesquitengo,16.66,Si,Si,Si,Si,Si
+432,2014,OCB,Barranca Apanquetzalco,17.11,Si,Si,Si,No,No
+433,2014,OCB,Río Apatlaco,21,Si,Si,Si,Si,No
+434,2014,OCB,Río Apatlaco,11.2,Si,Si,Si,Si,No
+435,2011,OCCCN,Río Aguanaval,29.52,Si,Si,Si,Si,No
+436,2013,OCCCN,Río Nazas,30,Si,Si,Si,Si,Si
+437,2013,OCCCN,Río Nazas,70,Si,Si,Si,Si,Si
+438,2014,OCCCN,Río Nazas,94,Si,Si,Si,Si,Si
+439,2009,OCFS, Río Vado Ancho,8.58,Si,Si,Si,Si,No
+440,2010,OCFS, Río San Roque,2.16,Si,Si,Si,Si,No
+441,2010,OCFS, Río San José el Arenal,1.46,Si,Si,Si,Si,No
+442,2010,OCFS,Río Pommarrosa,1.67,Si,Si,Si,Si,No
+443,2010,OCFS,Río 24 de Junio,2.35,Si,Si,Si,Si,No
+444,2010,OCFS, Río Coatancito,4.68,Si,Si,Si,Si,No
+445,2010,OCFS, Río Texcuyuapan,17.4,Si,Si,Si,Si,No
+446,2010,OCFS,Río Cusco,1.05,Si,Si,Si,Si,No
+447,2010,OCFS, Río Totoposte,5.02,Si,Si,Si,Si,No
+448,2011,OCFS,Río Yajalón,2.18,Si,Si,Si,Si,No
+449,2011,OCFS,Río Chalantenco,0.83,Si,Si,Si,Si,No
+450,2011,OCFS,Río Reforma,3.41,Si,Si,Si,Si,No
+451,2011,OCFS,Río Riito,4.6,Si,Si,Si,Si,No
+452,2011,OCFS,Río Santo Domingo,1.24,Si,Si,Si,Si,No
+453,2011,OCFS,Río San Felipe,1.24,Si,Si,Si,Si,No
+454,2011,OCFS,Río Chamula,2.48,Si,Si,Si,Si,No
+455,2011,OCFS,Río Fogotico,2.48,Si,Si,Si,Si,No
+456,2011,OCFS,Río Amarillo,9.96,Si,Si,Si,Si,No
+457,2011,OCFS,Río Pichucalco,0.93,Si,Si,Si,Si,No
+458,2011,OCFS,Río Bochil,2.31,Si,Si,Si,Si,No
+459,2012,OCFS,Río La Venta,15,Si,Si,Si,Si,No
+460,2013,OCFS,Río Patria Nueva norte 1.4 km (Arroyo  blanco) ,1.38,Si,Si,Si,Si,No
+461,2013,OCFS,Río Navajuelo,3.54,Si,Si,Si,Si,No
+462,2013,OCFS,Río San Felipe,3.5,Si,Si,Si,Si,No
+463,2013,OCFS,Río Fototico,3.45,Si,Si,Si,Si,No
+464,2013,OCFS,Río Cerro Hueco,4.4,Si,Si,Si,Si,No
+465,2013,OCFS,Río Patria Nueva Sur,5.16,Si,Si,Si,Si,No
+466,2013,OCFS,Río Amarillo,3.87,Si,Si,Si,Si,No
+467,2013,OCFS,Río Cuxtepeques (aguas abajo de la presa el portillo),9,Si,Si,Si,Si,No
+468,2013,OCFS,Río Chamula,5.66,Si,Si,Si,Si,No
+469,2014,OCFS, Río San Agustín,6.98,Si,Si,Si,Si,No
+470,2014,OCFS, Río Potinaspak,7,Si,Si,Si,Si,No
+471,2014,OCFS, Arroyo Blanco,1.2,Si,Si,Si,Si,No
+472,2014,OCFS, Río Chacona,15.3,Si,Si,Si,Si,No
+473,2014,OCFS, Río San Juan Sabinito o Poc-Pon,6,Si,Si,Si,Si,No
+474,2014,OCFS, Río Santa Ana,3.1,Si,Si,Si,Si,No
+475,2014,OCFS, Arroyo  del Sabinal (Berrio Zabal),16,Si,Si,Si,Si,No
+476,2014,OCFS, Río San Francisco,9,Si,Si,Si,Si,No
+477,2014,OCFS, Río Manantial San Juan sabinito (zapotal),1.4,Si,Si,Si,Si,No
+478,2014,OCFS, Río Grande,46.95,Si,Si,Si,Si,No
+479,2014,OCFS, Río 24 de Junio,3.1,Si,Si,Si,Si,No
+480,2014,OCFS, Río Rosario Poniente,3,Si,Si,Si,Si,No
+481,2014,OCFS, Río San José Chapultepec,1.8,Si,Si,Si,Si,No
+482,2014,OCFS, Río Ojo de Agua o Arroyo San Agustín,1.01,Si,Si,Si,Si,No
+483,2014,OCFS, Arroyo Paso de Burro (Cañaveral),5.54,Si,Si,Si,Si,No
+484,2014,OCFS, Río Chacona Sumidero,3,Si,Si,Si,Si,No
+485,2014,OCFS, Río Chacona San Fernando,3,Si,Si,Si,Si,No
+486,2014,OCFS,Río Santo Domingo,36,Si,Si,Si,Si,No
+487,2014,OCFS, Río Grijalva,75,Si,Si,Si,Si,No
+488,2014,OCFS, Río Suchiapa,50,Si,Si,Si,Si,No
+489,2014,OCFS, Río la Venta,29.4,Si,Si,Si,Si,No
+490,2014,OCFS, Río Pichucalco y Afluentes,24.9,Si,Si,Si,Si,No
+491,2014,OCFS, Río Tulijá,22.02,Si,Si,Si,Si,No
+492,2014,OCFS, Río el Achiote,5,Si,Si,Si,Si,No
+493,2014,OCFS, Río  Río chico,48.6,Si,Si,Si,Si,No
+494,2014,OCFS, Río Cahoacan,18.98,Si,Si,Si,Si,No
+495,2014,OCFS, Río Coatan,17.12,Si,Si,Si,Si,No
+496,2014,OCFS, Río Huehuetan,22,Si,Si,Si,Si,No
+497,2014,OCFS,Río Santo Domingo,10,Si,Si,Si,Si,No
+498,2014,OCFS, Río Huixtla,13.6,Si,Si,Si,Si,No
+499,2014,OCFS, Río Despoblado,14.24,Si,Si,Si,Si,No
+500,2014,OCFS, Río Cintalapa,19,Si,Si,Si,Si,No
+501,2014,OCFS, Río Cacaluta,8.5,Si,Si,Si,Si,No
+502,2014,OCFS, Río Zacatenco,13.99,Si,Si,Si,Si,No
+503,2014,OCFS, Río Lagartero,13,Si,Si,Si,Si,No
+504,2014,OCFS, Río Chicoasén del 0+150 al 1+500,1.35,Si,Si,Si,Si,No
+505,2014,OCFS, Grijalva 1+250 al 9+903.7,8.65,Si,Si,Si,Si,No
+506,2017,OCFS,Río Coatan,0.73,Si,Si,Si,No,No
+507,2019,OCFS,Zona de protección Presa Raudales (Nezahualcóyotl),0.5,Si,Si,Si,No,Si
+508,2015,OCFS, Río blanco,12,Si,Si,Si,Si,Si
+509,2013,OCGC,Río Blanco,5.02,Si,Si,Si,Si,No
+510,2013,OCGC,Río Puerco o Jicaro,2.94,Si,Si,Si,Si,No
+511,2013,OCGC,Río Troncones y Cocineros,10.5,Si,Si,Si,Si,No
+512,2014,OCGC,Laguna San Julián,10.92,Si,Si,Si,Si,Si
+513,2014,OCGC,Río Tepango,3.5,Si,Si,Si,Si,Si
+514,2014,OCGC,Río Tecolapan,2.5,Si,Si,Si,Si,Si
+515,2014,OCGC,Río Hueyapan,5.02,,,,,
+516,2014,OCGC,Río Nautla,6.03,Si,Si,Si,Si,Si
+517,2014,OCGC,Río Tuxpan,8.62,Si,Si,Si,Si,No
+518,2014,OCGC,Río Hueyapan,3.56,Si,Si,Si,Si,Si
+519,2014,OCGC,Río Papaloapan,12.5,Si,Si,Si,Si,No
+520,2014,OCGC, Arroyo Estero de Ídolo ,8.22,Si,Si,Si,Si,No
+521,2014,OCGC, Arroyo Oro Verde,2.29,Si,Si,Si,Si,Si
+522,2014,OCGC, Río Bobos ,7.56,Si,Si,Si,Si,No
+523,2019,OCGC, Arroyo  Toribio,0.26,Si,Si,Si,Si,No
+524,2014,OCGC, Río Misantla,4,Si,Si,Si,Si,Si
+525,2009,OCGN,"(Calabozo 0.95, Otates 5.53, Tempoal 3.6, La providencia 2.0, Tempoal 3.5)",15.84,Si,Si,Si,No,Si
+526,2010,OCGN," Río Tancochin, Río Frente a cd. Naranjos-Amatlán, Cervantes 0.2, Pemex, 0.2 y el Trebol 0.3) ",8.8,Si,Si,Si,No,Si
+527,2011,OCGN, Arroyo “La Cazuela” confluye con el Río “Mante”,7.4,Si,Si,Si,No,Si
+528,2012,OCGN,Canal de la Cortadura,0.2,Si,Si,Si,No,Si
+529,2012,OCGN,Laguna de Marland,61.72,Si,Si,Si,No,Si
+530,2012,OCGN, Río Panuco,29.7,Si,Si,Si,Si,No
+531,2013,OCGN,"Río  ""Mante""",3,Si,Si,Si,No,Si
+532,2013,OCGN,"103.84 km del Río guayalejo-tamesi,desde su desembocadura al Río panuco y hasta la estación hidroclimatológica Tamesí, y un área de inundación de 632.21 km² , b) lagunas el chairel, la escondida, champayan, la puente, toquillas, la alameda, la salada, la culebra, borregas, jopoy, quintero, la tortuga, mayorazgo, el camolote, la costa entre otras que integran el sistema lagunaRío  Río Tamesí por ambas márgenes del Río que quedan comprendidas dentro de la envolvente.",439.93,Si,Si,Si,Si,Si
+533,2013,OCGN,Presa Las Animas,64.7,Si,Si,Si,No,Si
+534,2014,OCGN,Río Soto la Marina,5.28,Si,Si,Si,Si,No
+535,2014,OCGN,Río Guayalejo,3.84,Si,Si,Si,Si,No
+536,2014,OCGN, Río Moctezuma,2.5,Si,Si,Si,Si,No
+537,2014,OCGN, Río Choy,0.95,Si,Si,Si,Si,No
+538,2014,OCGN, Río Tampaón,4.05,Si,Si,Si,Si,No
+539,2014,OCGN, Río Tempoal ,1.99,Si,Si,Si,Si,No
+540,2014,OCGN,Laguna Pueblo Viejo,72.81,Si,Si,Si,Si,No
+541,2007,OCLSP, Río Santiago,8,Si,Si,Si,No,No
+542,2014,OCLSP, Arroyo  de En medio,12.5,Si,Si,Si,Si,Si
+543,2019,OCLSP,"Presa ""El Órgano""",3.53,Si,Si,Si,Si,Si
+544,2014,OCLSP," Arroyo  Seco en Tlaquepaque, ",13.8,Si,Si,Si,Si,Si
+545,2014,OCLSP, Arroyo Garabatos,5.86,Si,Si,Si,Si,Si
+546,2014,OCLSP,"  Arroyo Grande en Zapopan, ",6.92,Si,Si,Si,Si,Si
+547,2014,OCLSP, Arroyo Colorado ,2.7,Si,Si,Si,Si,Si
+548,2014,OCLSP,  Río Lagos en Lagos de Moreno ,10.1,Si,Si,Si,Si,No
+549,2014,OCLSP,  Río Tepatitlán ,9.28,Si,Si,Si,Si,No
+550,2014,OCLSP, Río Ameca,31.8,Si,Si,Si,Si,Si
+551,2014,OCLSP,Río Mascota,12.38,Si,Si,Si,Si,Si
+552,2014,OCLSP,Laguna el Tule,7,Si,Si,Si,Si,Si
+553,2014,OCLSP,Laguna Zacoalco,27.8,Si,Si,Si,Si,Si
+554,2007,OCNO,Río Sonora,8.6,Si,Si,Si,Si,Si
+555,2013,OCNO,Río Yaqui,32.28,Si,Si,Si,Si,Si
+556,2014,OCNO,Río San Miguel,19.5,Si,Si,Si,Si,No
+557,2016,OCAVM,"Barranca Sin Nombre, en su colindancia con el predio ubicado en la Avenida Lomas de Vista Hermosa  No. 69, Colonia Vista Hermosa, Delegación Cuajimalpa, Ciudad de México",0.84,Si,Si,Si,Si,No
+558,2016,OCNO,Arroyo el Jaralito,2.01,Si,Si,Si,Si,No
+559,2014,OCNO,Río Sonora,21.9,Si,Si,Si,Si,No
+560,2014,OCNO,Río Altar,14.85,Si,Si,Si,Si,No
+561,2014,OCNO,Río Asunción,20.15,Si,Si,Si,Si,No
+562,2014,OCNO,Río Mayo,89.98,Si,Si,Si,Si,No
+563,2007,OCPBC,Río Tijuana,5,Si,Si,Si,No,No
+564,2007,OCPBC,Río El Gallo,3.78,Si,Si,Si,No,Si
+565,2007,OCPBC,Río Rosarito I,6.16,Si,Si,Si,No,Si
+566,2007,OCPBC,Río Las Torres I,2.36,Si,Si,Si,No,Si
+567,2007,OCPBC,Río Las Torres II,2.22,Si,Si,Si,No,Si
+568,2007,OCPBC, Río Aguajito 1,7.78,Si,Si,Si,No,Si
+569,2007,OCPBC, Río doña petra,2.91,Si,Si,Si,No,Si
+570,2007,OCPBC, Río Santa Catarina,7.06,Si,Si,Si,No,Si
+571,2007,OCPBC,Río Santo Domingo,14.93,Si,Si,Si,No,Si
+572,2007,OCPBC,Río La Misión,10.28,Si,Si,Si,No,Si
+573,2007,OCPBC,Arroyo Seco,7.7,Si,Si,Si,No,Si
+574,2009,OCPBC,Arroyo Las Palmas,21.08,Si,Si,Si,Si,Si
+575,2013,OCPBC,Arroyo El Sauzal,5.98,Si,Si,Si,Si,Si
+576,2013,OCPBC,Arroyo San Carlos,14.74,Si,Si,Si,Si,Si
+577,2014,OCPBC,Arroyo San Pablo,7.16,Si,Si,Si,Si,No
+578,2014,OCPBC,Arroyo Agua Fría,4.76,Si,Si,Si,Si,No
+579,2014,OCPBC,Arroyo Los Laureles,7.92,Si,Si,Si,Si,No
+580,2014,OCPBC, Arroyo Cueros de Venado,10.4,Si,Si,Si,Si,No
+581,2014,OCPBC,Arroyo Altiplano,4.44,Si,Si,Si,Si,No
+582,2014,OCPBC,Arroyo Huahuatay,15.98,Si,Si,Si,Si,No
+583,2014,OCPBC,Arroyo Rosarito,8.54,Si,Si,Si,Si,No
+584,2014,OCPBC,Arroyo Guadalupe,28,Si,Si,Si,Si,Si
+585,2014,OCPBC,Arroyo La Grulla,18,Si,Si,Si,Si,No
+586,2014,OCPBC, Arroyo Aguajito,11.24,Si,Si,Si,Si,No
+587,2014,OCPBC,Arroyo las Animas,5.1,Si,Si,Si,Si,No
+588,2014,OCPBC,Arroyo San Antonio,7.4,Si,Si,Si,Si,No
+589,2014,OCPBC,Arroyo San vicente,22,Si,Si,Si,Si,No
+590,2014,OCPBC,  Río Santo Tomas,20,Si,Si,Si,Si,No
+591,2010,OCPN,Río Presidio,14.25,Si,Si,Si,No,No
+592,2011,OCPN,Río Jabalines,11.07,Si,Si,Si,No,No
+593,2013,OCPN,Río Mocorito,20.05,Si,Si,Si,Si,Si
+594,2014,OCPN,Río San Lorenxo,49.28,Si,Si,Si,Si,Si
+595,2014,OCPN,Río Sinaloa,57.1,Si,Si,Si,Si,Si
+596,2010,OCPS,Río Atoyac,20.39,Si,Si,Si,No,Si
+597,2010,OCPS,Río Salado,7.93,Si,Si,Si,No,Si
+598,2010,OCPS,Río Los Perros,14.78,Si,Si,Si,Si,No
+599,2010,OCPS,Río Los Perros,14.78,Si,Si,Si,Si,No
+600,2011,OCPS,Río Chicapa,4.9,Si,Si,Si,No,Si
+601,2011,OCPS,Río Atoyac,25.32,Si,Si,Si,No,Si
+602,2013,OCPS,Río Tehuantepec,8.83,Si,Si,Si,Si,Si
+603,2013,OCPS,Río Ostuta,5,Si,Si,Si,Si,Si
+604,2013,OCPS,Río Cacaluta,9,Si,Si,Si,Si,Si
+605,2013,OCPS,Río Chiquito,18,Si,Si,Si,Si,Si
+606,2014,OCPS,Río Atoyac,44.67,Si,Si,Si,Si,No
+607,2014,OCPS,Río San Felipe,1.14,Si,Si,Si,Si,No
+608,2014,OCPS,Río Salado,14.86,Si,Si,Si,Si,No
+609,2007,OCRB,Río Pablillo,13.24,Si,Si,Si,No,No
+610,2010,OCRB,Río San Juan,15.26,Si,Si,Si,Si,No
+611,2010,OCRB,Río Santa Catarina,17.9,Si,Si,Si,Si,Si
+612,2010,OCRB,Río Santa Catarina,2.8,Si,Si,Si,Si,Si
+613,2012,OCRB,Río Salado,20,Si,Si,Si,No,No
+614,2014,OCRB,Río Seco o San Agustín,13.24,Si,Si,Si,Si,No
+615,2014,OCRB,Río La Chueca,16.22,Si,Si,Si,Si,No
+616,2014,OCRB,Río El Obispo,24,Si,Si,Si,Si,No
+617,2014,OCRB,Río San Juan,12.83,Si,Si,Si,Si,No
+618,2013,Puebla,Barranca Tlaloxtloc,4.3,Si,Si,Si,Si,Si
+619,2013,Puebla, Río Zapatero,5.8,Si,Si,Si,Si,Si
+620,2013,Puebla,Barranca Tlanxahuatl,8.4,Si,Si,Si,Si,Si
+621,2013,Puebla,Barranca Manzanilla,5.7,Si,Si,Si,Si,Si
+622,2013,Puebla,Barranca El Conde,11.17,Si,Si,Si,Si,Si
+623,2014,Puebla,Río Atoyac,11.99,Si,Si,Si,Si,Si
+624,2014,Puebla,Río San Francisco,2.37,Si,Si,Si,Si,Si
+625,2014,Puebla,Río Alseseca,13.28,Si,Si,Si,Si,Si
+626,2014,Puebla,Barranca Mixactlatl,7.12,Si,Si,Si,Si,Si
+627,2014,Puebla,Barranca Honda,5,Si,Si,Si,Si,Si
+628,2014,Puebla,Barranca El Aguaje,6.68,Si,Si,Si,Si,Si
+629,2014,Puebla,Barranca El Santuario,3.08,Si,Si,Si,Si,Si
+630,2014,Puebla,Río Grande,3.04,Si,Si,Si,Si,Si
+631,2014,Puebla,Río Zecepaco,9.02,Si,Si,Si,Si,Si
+632,2008,Querétaro,Rio El Pueblito,10.86,Si,Si,Si,Si,Si
+633,2010,Querétaro,Río El Pueblito,2.8,Si,Si,Si,Si,Si
+634,2011,Querétaro,Río del Real,6,Si,Si,Si,Si,Si
+635,2013,Querétaro,Río Jalpan,10.08,Si,Si,Si,Si,Si
+636,2014,Querétaro, Río Huimilpan,5.3,Si,Si,Si,Si,Si
+637,2011,Quintana Roo,Laguna de Bacalar,7.13,Si,Si,Si,Si,No
+638,2018,Quintana Roo,Laguna de Bacalar,5.17,Si,Si,Si,No,Si
+639,2014,Quintana Roo,Laguna de Bacalar,12.9,Si,Si,Si,Si,No
+640,2013,San Luis Potosí,Río Magdalena,5.88,Si,Si,Si,Si,Si
+641,2013,San Luis Potosí,Río Axtla,7.6,Si,Si,Si,Si,Si
+642,2014,San Luis Potosí,Río Altamira,8.02,Si,Si,Si,Si,No
+643,2014,San Luis Potosí,Río Jofre,7.15,Si,Si,Si,Si,No
+644,2014,San Luis Potosí,Río Moctezuma ,14.94,Si,Si,Si,Si,No
+645,2014,San Luis Potosí,Río Coy,20,Si,Si,Si,Si,No
+646,2014,San Luis Potosí,Ríos que cruzan la cabecera municipal de cd. valles,16.38,Si,Si,Si,Si,No
+647,2014,San Luis Potosí,Río Matlapa,7,Si,Si,Si,Si,No
+648,2014,San Luis Potosí,Río Moctezuma Tamazunchale,7,Si,Si,Si,Si,No
+649,2014,San Luis Potosí, Río Moctezuma Tanquian,7,Si,Si,Si,Si,No
+650,2014,San Luis Potosí,Río Santa Mária,7.5,Si,Si,Si,Si,No
+651,2007,Tabasco,Río Grijalva,11.09,Si,Si,Si,Si,No
+652,2007,Tabasco,Río Viejo Mezcalapa,21.19,Si,Si,Si,Si,No
+653,2007,Tabasco,Río La Sierra,1,Si,Si,Si,Si,Si
+654,2007,Tabasco,Río Medellín y Pigua ,8,Si,Si,Si,Si,No
+655,2007,Tabasco, Río Pichucalco,4,Si,Si,Si,Si,Si
+656,2007,Tabasco,Río Carrizal 30 km ,30.62,Si,Si,Si,Si,No
+657,2009,Tabasco,Río Samaría,11.4,Si,Si,Si,Si,Si
+658,2009,Tabasco,Río Carrizal,32,Si,Si,Si,Si,No
+659,2009,Tabasco,Río Viejo Mezcalapa,32.04,Si,Si,Si,Si,No
+660,2009,Tabasco,Río Medellín y Pigua ,25.93,Si,Si,Si,Si,Si
+661,2009,Tabasco,Río La Sierra,108.03,Si,Si,Si,Si,No
+662,2009,Tabasco,Río Teapa,76.13,Si,Si,Si,Si,No
+663,2010,Tabasco,Río Grijalva,38,Si,Si,Si,Si,No
+664,2010,Tabasco,Arroyo El Espejo,4.5,Si,Si,Si,Si,Si
+665,2010,Tabasco,Río Mezcalapa,73.18,Si,Si,Si,Si,Si
+666,2010,Tabasco,Río Puyacatengo,53.15,Si,Si,Si,Si,No
+667,2010,Tabasco,Laguna Las Ilusiones,29.33,Si,Si,Si,Si,Si
+668,2010,Tabasco,Río Grijalva,68.8,Si,Si,Si,Si,No
+669,2010,Tabasco,Río Samaría,45.15,Si,Si,Si,Si,No
+670,2011,Tabasco,Río Puxcatan,90,Si,Si,Si,Si,Si
+671,2012,Tabasco,Río El Zapote,15,Si,Si,Si,Si,No
+672,2013,Tabasco,Río Puxcatan,62.3,Si,Si,Si,Si,Si
+673,2013,Tabasco,Río PIchucalco,98.94,Si,Si,Si,Si,Si
+674,2014,Tabasco,Río Tulijá,140,Si,Si,Si,Si,No
+675,2014,Tabasco,Río Seco,65.8,Si,Si,Si,Si,No
+676,2014,Tabasco,Río Cunduacán,70,Si,Si,Si,Si,No
+677,2014,Tlaxcala,"Río los Negros y Barranca Llelotlamatlac,",10.42,Si,Si,Si,Si,No
+678,2014,Tlaxcala,Río Apizaquito,2.19,Si,Si,Si,Si,No
+679,2014,Tlaxcala,"Barranca la Ciénega, ",0.77,Si,Si,Si,Si,No
+680,2014,Tlaxcala,Barranca tecolota y dos afluentes,2.8,Si,Si,Si,Si,No
+681,2014,Zacatecas,Diversos arroyos,72.97,Si,Si,Si,Si,Si
+682,2014,Zacatecas,Arroyo la Susaya,5.3,Si,Si,Si,Si,Si
+683,2014,Zacatecas,Barranca de En medio,5,Si,Si,Si,Si,Si
+684,2014,Zacatecas,Barranca Lobatos y sus afluentes,6.92,Si,Si,Si,Si,Si
+685,2017,Zacatecas,Río Milpillas de la Sierra,10.61,Si,Si,Si,Si,Si
+686,2017,Zacatecas, Afluente 1 del Río Milpillas de la Sierra,2,Si,Si,Si,Si,Si
+687,2017,Zacatecas, Afluente 2 del Río Milpillas de la Sierra,2.31,Si,Si,Si,Si,Si
+688,2019,Guanajuato,Proyecto de  Río Apaseo y su afluente Obraje o Ixtla.,4.97,Si,Si,Si,Si,No
+689,2019,OCAVM,"Afluente de la Barranca de Tecamachalco, ubicado a la altura de la Av. Prolongación Loma de Vista Hermosa No. 45, colonia Lomas de Vista Hermosa Alcaldía de Cuajimalpa de Morelos en la Ciudad de México.",0.04,Si,Si,Si,No,No
+690,2018,OCAVM,Presa El Capulín y proyecto de  Río San Joaquiín del km 0+000 hasta la Zona de protección de la presa El Capulín,0.02,Si,Si,Si,No,Si
+691,2020,Tlaxcala,"Laguna de Acuitlapilco, ubicada en los municipios de Tlaxcala, Tepeyanco y Santa Isabel Xiloxoxtla, estado de Tlaxcala.",5.7,Si,Si,Si,Si,No
+692,2020,OCRB,"Proyecto de  Río Potosí, en los municipios de Montemorelos y Linares, en el estado de Nuevo León.",16.08,Si,Si,Si,Si,No
+693,2020,OCB,Barranca Puente Blanco 0+454 (Cruce 87+113),0.45,Si,No,No,No,No
+694,2020,OCB,Río Apatlaco 0+313 (Cruce 91+743),0.31,Si,No,No,No,No
+695,2020,OCB,Barranca Rivetex 0+313 (Cruce 0+483),0.313,Si,No,No,No,No
+696,2020,OCB,Barranca Tres Cruces 84+164 (Cruce 0+398),0.398,Si,No,No,No,No
+697,2020,OCB,Barranca Rivetex 0+501 (Cruce 83+122),0.5,Si,No,No,No,No
+698,2020,OCB,Barranca Sin nombre 0+387 (Cruce 80+466),0.39,Si,No,No,No,No
+699,2020,OCRB,Zona federal del vaso de la presa Libertad,38.32,Si,No,No,No,No
+700,2010,Aguascalientes,Presa Presidente Plutarco Elias Calles,72.95,No,Si,Si,No,Si
